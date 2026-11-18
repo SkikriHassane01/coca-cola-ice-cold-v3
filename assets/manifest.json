@@ -1,0 +1,2420 @@
+{
+  "schemaVersion": "3.0.0",
+  "generatedAt": "2026-11-18T17:43:52.044Z",
+  "projectName": "coke-landing-v3",
+  "budgets": {
+    "heroImageBytes": 180000,
+    "plateImageBytes": 90000,
+    "heroScrubVideoBytes": 5800000,
+    "loopVideoBytes": 2200000
+  },
+  "hero": {
+    "video": {
+      "id": "hero-scrub-video",
+      "kind": "video",
+      "sceneId": "scene-01-hero-approach,scene-02-hero-boundary,scene-03-hero-settle",
+      "file": "public/assets/hero-scrub.mp4",
+      "url": "/assets/hero-scrub.mp4",
+      "format": "mp4",
+      "bytes": 5529241,
+      "crf": 20,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Continuous 8-second scroll-driven descent over frosted obsidian ice canopy to chilled Coca-Cola contour glass bottle and red aluminum can",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 24,
+        "maxKeyframeGap": 8
+      }
+    },
+    "poster": {
+      "id": "hero-poster",
+      "sceneId": "scene-01-hero-approach",
+      "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can",
+      "defaultSrc": "/assets/hero-poster.webp",
+      "file": "public/assets/hero-poster.webp",
+      "bytes": 154212,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/hero-poster.webp",
+        "avif": "/assets/hero-poster.avif",
+        "webp640": "/assets/hero-poster-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster.webp",
+          "url": "/assets/hero-poster.webp",
+          "format": "webp",
+          "bytes": 154212,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        },
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster.avif",
+          "url": "/assets/hero-poster.avif",
+          "format": "avif",
+          "bytes": 110714,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        },
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster-640w.webp",
+          "url": "/assets/hero-poster-640w.webp",
+          "format": "webp",
+          "bytes": 53650,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        },
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster.jpg",
+          "url": "/assets/hero-poster.jpg",
+          "format": "jpg",
+          "bytes": 161438,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 6,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        }
+      ]
+    },
+    "end": {
+      "id": "hero-end",
+      "sceneId": "scene-03-hero-settle",
+      "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes",
+      "defaultSrc": "/assets/hero-end.webp",
+      "file": "public/assets/hero-end.webp",
+      "bytes": 105854,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/hero-end.webp",
+        "avif": "/assets/hero-end.avif",
+        "webp640": "/assets/hero-end-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end.webp",
+          "url": "/assets/hero-end.webp",
+          "format": "webp",
+          "bytes": 105854,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        },
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end.avif",
+          "url": "/assets/hero-end.avif",
+          "format": "avif",
+          "bytes": 60797,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        },
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end-640w.webp",
+          "url": "/assets/hero-end-640w.webp",
+          "format": "webp",
+          "bytes": 28342,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        },
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end.jpg",
+          "url": "/assets/hero-end.jpg",
+          "format": "jpg",
+          "bytes": 132713,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 4,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        }
+      ]
+    },
+    "mobileStatic": "/assets/hero-end-640w.webp",
+    "inspectionFramesDir": "raw_assets/frames/hero_scrub",
+    "inspectionFrameCount": 190
+  },
+  "videos": {
+    "craft-pour-video": {
+      "id": "craft-pour-video",
+      "kind": "video",
+      "sceneId": "scene-04-condensation-wipe",
+      "poster": "/assets/plate-craft-pour.webp",
+      "file": "public/assets/craft-pour.mp4",
+      "url": "/assets/craft-pour.mp4",
+      "format": "mp4",
+      "bytes": 2178095,
+      "crf": 28,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Slow-motion macro cola pour over crystal ice cubes in a fluted glass with crimson and glacial cyan rim lighting",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-original-video": {
+      "id": "flavor-original-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-original.webp",
+      "file": "public/assets/flavor-original.mp4",
+      "url": "/assets/flavor-original.mp4",
+      "format": "mp4",
+      "bytes": 1603133,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of chilled Coca-Cola Original Taste contour bottle and red can surrounded by drifting cold nitrogen vapor",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-zero-sugar-video": {
+      "id": "flavor-zero-sugar-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-zero-sugar.webp",
+      "file": "public/assets/flavor-zero-sugar.mp4",
+      "url": "/assets/flavor-zero-sugar.mp4",
+      "format": "mp4",
+      "bytes": 1018503,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of Coca-Cola Zero Sugar 12 fl oz and 7.5 fl oz cans with glacial cyan rim reflections and mist",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-cherry-video": {
+      "id": "flavor-cherry-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-cherry.webp",
+      "file": "public/assets/flavor-cherry.mp4",
+      "url": "/assets/flavor-cherry.mp4",
+      "format": "mp4",
+      "bytes": 990100,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of Coca-Cola Cherry can beside frosted cherries and ice cubes with cold vapor drift",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-vanilla-video": {
+      "id": "flavor-vanilla-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-vanilla.webp",
+      "file": "public/assets/flavor-vanilla.mp4",
+      "url": "/assets/flavor-vanilla.mp4",
+      "format": "mp4",
+      "bytes": 1003853,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of cool lavender-pearl Coca-Cola Vanilla can on crystal ice with drifting mist",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    }
+  },
+  "plates": {
+    "plate-craft-pour": {
+      "id": "plate-craft-pour",
+      "sceneId": "scene-04-condensation-wipe",
+      "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting",
+      "defaultSrc": "/assets/plate-craft-pour.webp",
+      "file": "public/assets/plate-craft-pour.webp",
+      "bytes": 87676,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-craft-pour.webp",
+        "avif": "/assets/plate-craft-pour.avif",
+        "webp640": "/assets/plate-craft-pour-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-craft-pour",
+          "kind": "plate",
+          "file": "public/assets/plate-craft-pour.webp",
+          "url": "/assets/plate-craft-pour.webp",
+          "format": "webp",
+          "bytes": 87676,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 60,
+          "withinBudget": true,
+          "sceneId": "scene-04-condensation-wipe",
+          "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+        },
+        {
+          "id": "plate-craft-pour",
+          "kind": "plate",
+          "file": "public/assets/plate-craft-pour.avif",
+          "url": "/assets/plate-craft-pour.avif",
+          "format": "avif",
+          "bytes": 88488,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-04-condensation-wipe",
+          "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+        },
+        {
+          "id": "plate-craft-pour",
+          "kind": "plate",
+          "file": "public/assets/plate-craft-pour-640w.webp",
+          "url": "/assets/plate-craft-pour-640w.webp",
+          "format": "webp",
+          "bytes": 44126,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-04-condensation-wipe",
+          "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+        }
+      ]
+    },
+    "plate-pack-original": {
+      "id": "plate-pack-original",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate",
+      "defaultSrc": "/assets/plate-pack-original.webp",
+      "file": "public/assets/plate-pack-original.webp",
+      "bytes": 83950,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-original.webp",
+        "avif": "/assets/plate-pack-original.avif",
+        "webp640": "/assets/plate-pack-original-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-original",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-original.webp",
+          "url": "/assets/plate-pack-original.webp",
+          "format": "webp",
+          "bytes": 83950,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 66,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+        },
+        {
+          "id": "plate-pack-original",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-original.avif",
+          "url": "/assets/plate-pack-original.avif",
+          "format": "avif",
+          "bytes": 77318,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+        },
+        {
+          "id": "plate-pack-original",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-original-640w.webp",
+          "url": "/assets/plate-pack-original-640w.webp",
+          "format": "webp",
+          "bytes": 39764,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+        }
+      ]
+    },
+    "plate-pack-zero-sugar": {
+      "id": "plate-pack-zero-sugar",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice",
+      "defaultSrc": "/assets/plate-pack-zero-sugar.webp",
+      "file": "public/assets/plate-pack-zero-sugar.webp",
+      "bytes": 71622,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-zero-sugar.webp",
+        "avif": "/assets/plate-pack-zero-sugar.avif",
+        "webp640": "/assets/plate-pack-zero-sugar-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-zero-sugar",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-zero-sugar.webp",
+          "url": "/assets/plate-pack-zero-sugar.webp",
+          "format": "webp",
+          "bytes": 71622,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+        },
+        {
+          "id": "plate-pack-zero-sugar",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-zero-sugar.avif",
+          "url": "/assets/plate-pack-zero-sugar.avif",
+          "format": "avif",
+          "bytes": 51375,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+        },
+        {
+          "id": "plate-pack-zero-sugar",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-zero-sugar-640w.webp",
+          "url": "/assets/plate-pack-zero-sugar-640w.webp",
+          "format": "webp",
+          "bytes": 25646,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+        }
+      ]
+    },
+    "plate-pack-cherry": {
+      "id": "plate-pack-cherry",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate",
+      "defaultSrc": "/assets/plate-pack-cherry.webp",
+      "file": "public/assets/plate-pack-cherry.webp",
+      "bytes": 69394,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-cherry.webp",
+        "avif": "/assets/plate-pack-cherry.avif",
+        "webp640": "/assets/plate-pack-cherry-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-cherry",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-cherry.webp",
+          "url": "/assets/plate-pack-cherry.webp",
+          "format": "webp",
+          "bytes": 69394,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+        },
+        {
+          "id": "plate-pack-cherry",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-cherry.avif",
+          "url": "/assets/plate-pack-cherry.avif",
+          "format": "avif",
+          "bytes": 49189,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+        },
+        {
+          "id": "plate-pack-cherry",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-cherry-640w.webp",
+          "url": "/assets/plate-pack-cherry-640w.webp",
+          "format": "webp",
+          "bytes": 25618,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+        }
+      ]
+    },
+    "plate-pack-vanilla": {
+      "id": "plate-pack-vanilla",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt",
+      "defaultSrc": "/assets/plate-pack-vanilla.webp",
+      "file": "public/assets/plate-pack-vanilla.webp",
+      "bytes": 74016,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-vanilla.webp",
+        "avif": "/assets/plate-pack-vanilla.avif",
+        "webp640": "/assets/plate-pack-vanilla-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-vanilla",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-vanilla.webp",
+          "url": "/assets/plate-pack-vanilla.webp",
+          "format": "webp",
+          "bytes": 74016,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+        },
+        {
+          "id": "plate-pack-vanilla",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-vanilla.avif",
+          "url": "/assets/plate-pack-vanilla.avif",
+          "format": "avif",
+          "bytes": 35843,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+        },
+        {
+          "id": "plate-pack-vanilla",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-vanilla-640w.webp",
+          "url": "/assets/plate-pack-vanilla-640w.webp",
+          "format": "webp",
+          "bytes": 22694,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+        }
+      ]
+    },
+    "plate-moment-host": {
+      "id": "plate-moment-host",
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers",
+      "defaultSrc": "/assets/plate-moment-host.webp",
+      "file": "public/assets/plate-moment-host.webp",
+      "bytes": 68310,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-moment-host.webp",
+        "avif": "/assets/plate-moment-host.avif",
+        "webp640": "/assets/plate-moment-host-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-moment-host",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-host.webp",
+          "url": "/assets/plate-moment-host.webp",
+          "format": "webp",
+          "bytes": 68310,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+        },
+        {
+          "id": "plate-moment-host",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-host.avif",
+          "url": "/assets/plate-moment-host.avif",
+          "format": "avif",
+          "bytes": 32667,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+        },
+        {
+          "id": "plate-moment-host",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-host-640w.webp",
+          "url": "/assets/plate-moment-host-640w.webp",
+          "format": "webp",
+          "bytes": 19938,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+        }
+      ]
+    },
+    "plate-moment-reset": {
+      "id": "plate-moment-reset",
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat",
+      "defaultSrc": "/assets/plate-moment-reset.webp",
+      "file": "public/assets/plate-moment-reset.webp",
+      "bytes": 39578,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-moment-reset.webp",
+        "avif": "/assets/plate-moment-reset.avif",
+        "webp640": "/assets/plate-moment-reset-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-moment-reset",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-reset.webp",
+          "url": "/assets/plate-moment-reset.webp",
+          "format": "webp",
+          "bytes": 39578,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+        },
+        {
+          "id": "plate-moment-reset",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-reset.avif",
+          "url": "/assets/plate-moment-reset.avif",
+          "format": "avif",
+          "bytes": 17550,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+        },
+        {
+          "id": "plate-moment-reset",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-reset-640w.webp",
+          "url": "/assets/plate-moment-reset-640w.webp",
+          "format": "webp",
+          "bytes": 11996,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+        }
+      ]
+    },
+    "plate-moment-cinema": {
+      "id": "plate-moment-cinema",
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist",
+      "defaultSrc": "/assets/plate-moment-cinema.webp",
+      "file": "public/assets/plate-moment-cinema.webp",
+      "bytes": 70958,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-moment-cinema.webp",
+        "avif": "/assets/plate-moment-cinema.avif",
+        "webp640": "/assets/plate-moment-cinema-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-moment-cinema",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-cinema.webp",
+          "url": "/assets/plate-moment-cinema.webp",
+          "format": "webp",
+          "bytes": 70958,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+        },
+        {
+          "id": "plate-moment-cinema",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-cinema.avif",
+          "url": "/assets/plate-moment-cinema.avif",
+          "format": "avif",
+          "bytes": 47120,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+        },
+        {
+          "id": "plate-moment-cinema",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-cinema-640w.webp",
+          "url": "/assets/plate-moment-cinema-640w.webp",
+          "format": "webp",
+          "bytes": 26776,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "id": "hero-poster",
+      "kind": "hero",
+      "file": "public/assets/hero-poster.webp",
+      "url": "/assets/hero-poster.webp",
+      "format": "webp",
+      "bytes": 154212,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 78,
+      "withinBudget": true,
+      "sceneId": "scene-01-hero-approach",
+      "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+    },
+    {
+      "id": "hero-poster",
+      "kind": "hero",
+      "file": "public/assets/hero-poster.avif",
+      "url": "/assets/hero-poster.avif",
+      "format": "avif",
+      "bytes": 110714,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-01-hero-approach",
+      "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+    },
+    {
+      "id": "hero-poster",
+      "kind": "hero",
+      "file": "public/assets/hero-poster-640w.webp",
+      "url": "/assets/hero-poster-640w.webp",
+      "format": "webp",
+      "bytes": 53650,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-01-hero-approach",
+      "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+    },
+    {
+      "id": "hero-poster",
+      "kind": "hero",
+      "file": "public/assets/hero-poster.jpg",
+      "url": "/assets/hero-poster.jpg",
+      "format": "jpg",
+      "bytes": 161438,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 6,
+      "withinBudget": true,
+      "sceneId": "scene-01-hero-approach",
+      "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+    },
+    {
+      "id": "hero-end",
+      "kind": "hero",
+      "file": "public/assets/hero-end.webp",
+      "url": "/assets/hero-end.webp",
+      "format": "webp",
+      "bytes": 105854,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-03-hero-settle",
+      "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+    },
+    {
+      "id": "hero-end",
+      "kind": "hero",
+      "file": "public/assets/hero-end.avif",
+      "url": "/assets/hero-end.avif",
+      "format": "avif",
+      "bytes": 60797,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-03-hero-settle",
+      "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+    },
+    {
+      "id": "hero-end",
+      "kind": "hero",
+      "file": "public/assets/hero-end-640w.webp",
+      "url": "/assets/hero-end-640w.webp",
+      "format": "webp",
+      "bytes": 28342,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-03-hero-settle",
+      "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+    },
+    {
+      "id": "hero-end",
+      "kind": "hero",
+      "file": "public/assets/hero-end.jpg",
+      "url": "/assets/hero-end.jpg",
+      "format": "jpg",
+      "bytes": 132713,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 4,
+      "withinBudget": true,
+      "sceneId": "scene-03-hero-settle",
+      "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+    },
+    {
+      "id": "plate-craft-pour",
+      "kind": "plate",
+      "file": "public/assets/plate-craft-pour.webp",
+      "url": "/assets/plate-craft-pour.webp",
+      "format": "webp",
+      "bytes": 87676,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 60,
+      "withinBudget": true,
+      "sceneId": "scene-04-condensation-wipe",
+      "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+    },
+    {
+      "id": "plate-craft-pour",
+      "kind": "plate",
+      "file": "public/assets/plate-craft-pour.avif",
+      "url": "/assets/plate-craft-pour.avif",
+      "format": "avif",
+      "bytes": 88488,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-04-condensation-wipe",
+      "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+    },
+    {
+      "id": "plate-craft-pour",
+      "kind": "plate",
+      "file": "public/assets/plate-craft-pour-640w.webp",
+      "url": "/assets/plate-craft-pour-640w.webp",
+      "format": "webp",
+      "bytes": 44126,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-04-condensation-wipe",
+      "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+    },
+    {
+      "id": "plate-pack-original",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-original.webp",
+      "url": "/assets/plate-pack-original.webp",
+      "format": "webp",
+      "bytes": 83950,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 66,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+    },
+    {
+      "id": "plate-pack-original",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-original.avif",
+      "url": "/assets/plate-pack-original.avif",
+      "format": "avif",
+      "bytes": 77318,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+    },
+    {
+      "id": "plate-pack-original",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-original-640w.webp",
+      "url": "/assets/plate-pack-original-640w.webp",
+      "format": "webp",
+      "bytes": 39764,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+    },
+    {
+      "id": "plate-pack-zero-sugar",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-zero-sugar.webp",
+      "url": "/assets/plate-pack-zero-sugar.webp",
+      "format": "webp",
+      "bytes": 71622,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 78,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+    },
+    {
+      "id": "plate-pack-zero-sugar",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-zero-sugar.avif",
+      "url": "/assets/plate-pack-zero-sugar.avif",
+      "format": "avif",
+      "bytes": 51375,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+    },
+    {
+      "id": "plate-pack-zero-sugar",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-zero-sugar-640w.webp",
+      "url": "/assets/plate-pack-zero-sugar-640w.webp",
+      "format": "webp",
+      "bytes": 25646,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+    },
+    {
+      "id": "plate-pack-cherry",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-cherry.webp",
+      "url": "/assets/plate-pack-cherry.webp",
+      "format": "webp",
+      "bytes": 69394,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 78,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+    },
+    {
+      "id": "plate-pack-cherry",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-cherry.avif",
+      "url": "/assets/plate-pack-cherry.avif",
+      "format": "avif",
+      "bytes": 49189,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+    },
+    {
+      "id": "plate-pack-cherry",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-cherry-640w.webp",
+      "url": "/assets/plate-pack-cherry-640w.webp",
+      "format": "webp",
+      "bytes": 25618,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+    },
+    {
+      "id": "plate-pack-vanilla",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-vanilla.webp",
+      "url": "/assets/plate-pack-vanilla.webp",
+      "format": "webp",
+      "bytes": 74016,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+    },
+    {
+      "id": "plate-pack-vanilla",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-vanilla.avif",
+      "url": "/assets/plate-pack-vanilla.avif",
+      "format": "avif",
+      "bytes": 35843,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+    },
+    {
+      "id": "plate-pack-vanilla",
+      "kind": "plate",
+      "file": "public/assets/plate-pack-vanilla-640w.webp",
+      "url": "/assets/plate-pack-vanilla-640w.webp",
+      "format": "webp",
+      "bytes": 22694,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+    },
+    {
+      "id": "plate-moment-host",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-host.webp",
+      "url": "/assets/plate-moment-host.webp",
+      "format": "webp",
+      "bytes": 68310,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+    },
+    {
+      "id": "plate-moment-host",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-host.avif",
+      "url": "/assets/plate-moment-host.avif",
+      "format": "avif",
+      "bytes": 32667,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+    },
+    {
+      "id": "plate-moment-host",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-host-640w.webp",
+      "url": "/assets/plate-moment-host-640w.webp",
+      "format": "webp",
+      "bytes": 19938,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+    },
+    {
+      "id": "plate-moment-reset",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-reset.webp",
+      "url": "/assets/plate-moment-reset.webp",
+      "format": "webp",
+      "bytes": 39578,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+    },
+    {
+      "id": "plate-moment-reset",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-reset.avif",
+      "url": "/assets/plate-moment-reset.avif",
+      "format": "avif",
+      "bytes": 17550,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+    },
+    {
+      "id": "plate-moment-reset",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-reset-640w.webp",
+      "url": "/assets/plate-moment-reset-640w.webp",
+      "format": "webp",
+      "bytes": 11996,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+    },
+    {
+      "id": "plate-moment-cinema",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-cinema.webp",
+      "url": "/assets/plate-moment-cinema.webp",
+      "format": "webp",
+      "bytes": 70958,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 78,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+    },
+    {
+      "id": "plate-moment-cinema",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-cinema.avif",
+      "url": "/assets/plate-moment-cinema.avif",
+      "format": "avif",
+      "bytes": 47120,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "quality": 28,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+    },
+    {
+      "id": "plate-moment-cinema",
+      "kind": "plate",
+      "file": "public/assets/plate-moment-cinema-640w.webp",
+      "url": "/assets/plate-moment-cinema-640w.webp",
+      "format": "webp",
+      "bytes": 26776,
+      "dims": {
+        "width": 640,
+        "height": 358
+      },
+      "quality": 84,
+      "withinBudget": true,
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+    },
+    {
+      "id": "hero-scrub-video",
+      "kind": "video",
+      "sceneId": "scene-01-hero-approach,scene-02-hero-boundary,scene-03-hero-settle",
+      "file": "public/assets/hero-scrub.mp4",
+      "url": "/assets/hero-scrub.mp4",
+      "format": "mp4",
+      "bytes": 5529241,
+      "crf": 20,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Continuous 8-second scroll-driven descent over frosted obsidian ice canopy to chilled Coca-Cola contour glass bottle and red aluminum can",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 24,
+        "maxKeyframeGap": 8
+      }
+    },
+    {
+      "id": "craft-pour-video",
+      "kind": "video",
+      "sceneId": "scene-04-condensation-wipe",
+      "poster": "/assets/plate-craft-pour.webp",
+      "file": "public/assets/craft-pour.mp4",
+      "url": "/assets/craft-pour.mp4",
+      "format": "mp4",
+      "bytes": 2178095,
+      "crf": 28,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Slow-motion macro cola pour over crystal ice cubes in a fluted glass with crimson and glacial cyan rim lighting",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    {
+      "id": "flavor-original-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-original.webp",
+      "file": "public/assets/flavor-original.mp4",
+      "url": "/assets/flavor-original.mp4",
+      "format": "mp4",
+      "bytes": 1603133,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of chilled Coca-Cola Original Taste contour bottle and red can surrounded by drifting cold nitrogen vapor",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    {
+      "id": "flavor-zero-sugar-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-zero-sugar.webp",
+      "file": "public/assets/flavor-zero-sugar.mp4",
+      "url": "/assets/flavor-zero-sugar.mp4",
+      "format": "mp4",
+      "bytes": 1018503,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of Coca-Cola Zero Sugar 12 fl oz and 7.5 fl oz cans with glacial cyan rim reflections and mist",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    {
+      "id": "flavor-cherry-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-cherry.webp",
+      "file": "public/assets/flavor-cherry.mp4",
+      "url": "/assets/flavor-cherry.mp4",
+      "format": "mp4",
+      "bytes": 990100,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of Coca-Cola Cherry can beside frosted cherries and ice cubes with cold vapor drift",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    {
+      "id": "flavor-vanilla-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-vanilla.webp",
+      "file": "public/assets/flavor-vanilla.mp4",
+      "url": "/assets/flavor-vanilla.mp4",
+      "format": "mp4",
+      "bytes": 1003853,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of cool lavender-pearl Coca-Cola Vanilla can on crystal ice with drifting mist",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    }
+  ],
+  "byId": {
+    "hero-poster": {
+      "id": "hero-poster",
+      "sceneId": "scene-01-hero-approach",
+      "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can",
+      "defaultSrc": "/assets/hero-poster.webp",
+      "file": "public/assets/hero-poster.webp",
+      "bytes": 154212,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/hero-poster.webp",
+        "avif": "/assets/hero-poster.avif",
+        "webp640": "/assets/hero-poster-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster.webp",
+          "url": "/assets/hero-poster.webp",
+          "format": "webp",
+          "bytes": 154212,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        },
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster.avif",
+          "url": "/assets/hero-poster.avif",
+          "format": "avif",
+          "bytes": 110714,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        },
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster-640w.webp",
+          "url": "/assets/hero-poster-640w.webp",
+          "format": "webp",
+          "bytes": 53650,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        },
+        {
+          "id": "hero-poster",
+          "kind": "hero",
+          "file": "public/assets/hero-poster.jpg",
+          "url": "/assets/hero-poster.jpg",
+          "format": "jpg",
+          "bytes": 161438,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 6,
+          "withinBudget": true,
+          "sceneId": "scene-01-hero-approach",
+          "alt": "Elevated frosted obsidian basalt ice canopy with Coca-Cola crimson rim light and glacial cyan mist above emerging bottle and red can"
+        }
+      ]
+    },
+    "hero-end": {
+      "id": "hero-end",
+      "sceneId": "scene-03-hero-settle",
+      "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes",
+      "defaultSrc": "/assets/hero-end.webp",
+      "file": "public/assets/hero-end.webp",
+      "bytes": 105854,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/hero-end.webp",
+        "avif": "/assets/hero-end.avif",
+        "webp640": "/assets/hero-end-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end.webp",
+          "url": "/assets/hero-end.webp",
+          "format": "webp",
+          "bytes": 105854,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        },
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end.avif",
+          "url": "/assets/hero-end.avif",
+          "format": "avif",
+          "bytes": 60797,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        },
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end-640w.webp",
+          "url": "/assets/hero-end-640w.webp",
+          "format": "webp",
+          "bytes": 28342,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        },
+        {
+          "id": "hero-end",
+          "kind": "hero",
+          "file": "public/assets/hero-end.jpg",
+          "url": "/assets/hero-end.jpg",
+          "format": "jpg",
+          "bytes": 132713,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 4,
+          "withinBudget": true,
+          "sceneId": "scene-03-hero-settle",
+          "alt": "Frost-beaded 8 fl oz Coca-Cola contour glass bottle beside a chilled 12 fl oz red Coca-Cola aluminum can on wet obsidian basalt surrounded by clear ice cubes"
+        }
+      ]
+    },
+    "plate-craft-pour": {
+      "id": "plate-craft-pour",
+      "sceneId": "scene-04-condensation-wipe",
+      "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting",
+      "defaultSrc": "/assets/plate-craft-pour.webp",
+      "file": "public/assets/plate-craft-pour.webp",
+      "bytes": 87676,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-craft-pour.webp",
+        "avif": "/assets/plate-craft-pour.avif",
+        "webp640": "/assets/plate-craft-pour-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-craft-pour",
+          "kind": "plate",
+          "file": "public/assets/plate-craft-pour.webp",
+          "url": "/assets/plate-craft-pour.webp",
+          "format": "webp",
+          "bytes": 87676,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 60,
+          "withinBudget": true,
+          "sceneId": "scene-04-condensation-wipe",
+          "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+        },
+        {
+          "id": "plate-craft-pour",
+          "kind": "plate",
+          "file": "public/assets/plate-craft-pour.avif",
+          "url": "/assets/plate-craft-pour.avif",
+          "format": "avif",
+          "bytes": 88488,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-04-condensation-wipe",
+          "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+        },
+        {
+          "id": "plate-craft-pour",
+          "kind": "plate",
+          "file": "public/assets/plate-craft-pour-640w.webp",
+          "url": "/assets/plate-craft-pour-640w.webp",
+          "format": "webp",
+          "bytes": 44126,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-04-condensation-wipe",
+          "alt": "Macro dark ruby cola pouring and fizzing over crystal ice cubes inside a fluted tumbler on wet obsidian basalt with crimson and cyan rim lighting"
+        }
+      ]
+    },
+    "plate-pack-original": {
+      "id": "plate-pack-original",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate",
+      "defaultSrc": "/assets/plate-pack-original.webp",
+      "file": "public/assets/plate-pack-original.webp",
+      "bytes": 83950,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-original.webp",
+        "avif": "/assets/plate-pack-original.avif",
+        "webp640": "/assets/plate-pack-original-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-original",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-original.webp",
+          "url": "/assets/plate-pack-original.webp",
+          "format": "webp",
+          "bytes": 83950,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 66,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+        },
+        {
+          "id": "plate-pack-original",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-original.avif",
+          "url": "/assets/plate-pack-original.avif",
+          "format": "avif",
+          "bytes": 77318,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+        },
+        {
+          "id": "plate-pack-original",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-original-640w.webp",
+          "url": "/assets/plate-pack-original-640w.webp",
+          "format": "webp",
+          "bytes": 39764,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Chilled Coca-Cola Original Taste 12 fl oz red aluminum can and 8 fl oz contour glass bottle nestled in crushed clear ice on continuous wet dark obsidian slate"
+        }
+      ]
+    },
+    "plate-pack-zero-sugar": {
+      "id": "plate-pack-zero-sugar",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice",
+      "defaultSrc": "/assets/plate-pack-zero-sugar.webp",
+      "file": "public/assets/plate-pack-zero-sugar.webp",
+      "bytes": 71622,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-zero-sugar.webp",
+        "avif": "/assets/plate-pack-zero-sugar.avif",
+        "webp640": "/assets/plate-pack-zero-sugar-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-zero-sugar",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-zero-sugar.webp",
+          "url": "/assets/plate-pack-zero-sugar.webp",
+          "format": "webp",
+          "bytes": 71622,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+        },
+        {
+          "id": "plate-pack-zero-sugar",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-zero-sugar.avif",
+          "url": "/assets/plate-pack-zero-sugar.avif",
+          "format": "avif",
+          "bytes": 51375,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+        },
+        {
+          "id": "plate-pack-zero-sugar",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-zero-sugar-640w.webp",
+          "url": "/assets/plate-pack-zero-sugar-640w.webp",
+          "format": "webp",
+          "bytes": 25646,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Matte obsidian-black and red Coca-Cola Zero Sugar 12 fl oz can and 7.5 fl oz mini can covered in condensation droplets on faceted ice"
+        }
+      ]
+    },
+    "plate-pack-cherry": {
+      "id": "plate-pack-cherry",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate",
+      "defaultSrc": "/assets/plate-pack-cherry.webp",
+      "file": "public/assets/plate-pack-cherry.webp",
+      "bytes": 69394,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-cherry.webp",
+        "avif": "/assets/plate-pack-cherry.avif",
+        "webp640": "/assets/plate-pack-cherry-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-cherry",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-cherry.webp",
+          "url": "/assets/plate-pack-cherry.webp",
+          "format": "webp",
+          "bytes": 69394,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+        },
+        {
+          "id": "plate-pack-cherry",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-cherry.avif",
+          "url": "/assets/plate-pack-cherry.avif",
+          "format": "avif",
+          "bytes": 49189,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+        },
+        {
+          "id": "plate-pack-cherry",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-cherry-640w.webp",
+          "url": "/assets/plate-pack-cherry-640w.webp",
+          "format": "webp",
+          "bytes": 25618,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Condensation-beaded Coca-Cola Cherry 12 fl oz aluminum can beside two frosted dark cherries and clear ice cubes on wet obsidian slate"
+        }
+      ]
+    },
+    "plate-pack-vanilla": {
+      "id": "plate-pack-vanilla",
+      "sceneId": "scene-05-flavor-gallery",
+      "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt",
+      "defaultSrc": "/assets/plate-pack-vanilla.webp",
+      "file": "public/assets/plate-pack-vanilla.webp",
+      "bytes": 74016,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-pack-vanilla.webp",
+        "avif": "/assets/plate-pack-vanilla.avif",
+        "webp640": "/assets/plate-pack-vanilla-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-pack-vanilla",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-vanilla.webp",
+          "url": "/assets/plate-pack-vanilla.webp",
+          "format": "webp",
+          "bytes": 74016,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+        },
+        {
+          "id": "plate-pack-vanilla",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-vanilla.avif",
+          "url": "/assets/plate-pack-vanilla.avif",
+          "format": "avif",
+          "bytes": 35843,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+        },
+        {
+          "id": "plate-pack-vanilla",
+          "kind": "plate",
+          "file": "public/assets/plate-pack-vanilla-640w.webp",
+          "url": "/assets/plate-pack-vanilla-640w.webp",
+          "format": "webp",
+          "bytes": 22694,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-05-flavor-gallery",
+          "alt": "Frost-beaded Coca-Cola Vanilla 12 fl oz pearl-silver aluminum can resting in clear ice cubes over dark obsidian basalt"
+        }
+      ]
+    },
+    "plate-moment-host": {
+      "id": "plate-moment-host",
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers",
+      "defaultSrc": "/assets/plate-moment-host.webp",
+      "file": "public/assets/plate-moment-host.webp",
+      "bytes": 68310,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-moment-host.webp",
+        "avif": "/assets/plate-moment-host.avif",
+        "webp640": "/assets/plate-moment-host-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-moment-host",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-host.webp",
+          "url": "/assets/plate-moment-host.webp",
+          "format": "webp",
+          "bytes": 68310,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+        },
+        {
+          "id": "plate-moment-host",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-host.avif",
+          "url": "/assets/plate-moment-host.avif",
+          "format": "avif",
+          "bytes": 32667,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+        },
+        {
+          "id": "plate-moment-host",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-host-640w.webp",
+          "url": "/assets/plate-moment-host-640w.webp",
+          "format": "webp",
+          "bytes": 19938,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Matte black steel ice tub packed with crushed ice holding chilled Coca-Cola Original Taste and Zero Sugar cans beside two frosted tumblers"
+        }
+      ]
+    },
+    "plate-moment-reset": {
+      "id": "plate-moment-reset",
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat",
+      "defaultSrc": "/assets/plate-moment-reset.webp",
+      "file": "public/assets/plate-moment-reset.webp",
+      "bytes": 39578,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-moment-reset.webp",
+        "avif": "/assets/plate-moment-reset.avif",
+        "webp640": "/assets/plate-moment-reset-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-moment-reset",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-reset.webp",
+          "url": "/assets/plate-moment-reset.webp",
+          "format": "webp",
+          "bytes": 39578,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+        },
+        {
+          "id": "plate-moment-reset",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-reset.avif",
+          "url": "/assets/plate-moment-reset.avif",
+          "format": "avif",
+          "bytes": 17550,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+        },
+        {
+          "id": "plate-moment-reset",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-reset-640w.webp",
+          "url": "/assets/plate-moment-reset-640w.webp",
+          "format": "webp",
+          "bytes": 11996,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Chilled 7.5 fl oz Coca-Cola Original Taste mini can with condensation beads next to a frosted glass coaster on an obsidian desk mat"
+        }
+      ]
+    },
+    "plate-moment-cinema": {
+      "id": "plate-moment-cinema",
+      "sceneId": "scene-06-moments-parallax",
+      "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist",
+      "defaultSrc": "/assets/plate-moment-cinema.webp",
+      "file": "public/assets/plate-moment-cinema.webp",
+      "bytes": 70958,
+      "dims": {
+        "width": 1376,
+        "height": 768
+      },
+      "formats": {
+        "webp": "/assets/plate-moment-cinema.webp",
+        "avif": "/assets/plate-moment-cinema.avif",
+        "webp640": "/assets/plate-moment-cinema-640w.webp"
+      },
+      "variants": [
+        {
+          "id": "plate-moment-cinema",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-cinema.webp",
+          "url": "/assets/plate-moment-cinema.webp",
+          "format": "webp",
+          "bytes": 70958,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 78,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+        },
+        {
+          "id": "plate-moment-cinema",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-cinema.avif",
+          "url": "/assets/plate-moment-cinema.avif",
+          "format": "avif",
+          "bytes": 47120,
+          "dims": {
+            "width": 1376,
+            "height": 768
+          },
+          "quality": 28,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+        },
+        {
+          "id": "plate-moment-cinema",
+          "kind": "plate",
+          "file": "public/assets/plate-moment-cinema-640w.webp",
+          "url": "/assets/plate-moment-cinema-640w.webp",
+          "format": "webp",
+          "bytes": 26776,
+          "dims": {
+            "width": 640,
+            "height": 358
+          },
+          "quality": 84,
+          "withinBudget": true,
+          "sceneId": "scene-06-moments-parallax",
+          "alt": "Two frost-beaded 8 fl oz Coca-Cola contour glass bottles beside crystal ice tumblers with rising micro-bubbles in cool cinema projector mist"
+        }
+      ]
+    },
+    "hero-scrub": {
+      "id": "hero-scrub-video",
+      "kind": "video",
+      "sceneId": "scene-01-hero-approach,scene-02-hero-boundary,scene-03-hero-settle",
+      "file": "public/assets/hero-scrub.mp4",
+      "url": "/assets/hero-scrub.mp4",
+      "format": "mp4",
+      "bytes": 5529241,
+      "crf": 20,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Continuous 8-second scroll-driven descent over frosted obsidian ice canopy to chilled Coca-Cola contour glass bottle and red aluminum can",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 24,
+        "maxKeyframeGap": 8
+      }
+    },
+    "craft-pour-video": {
+      "id": "craft-pour-video",
+      "kind": "video",
+      "sceneId": "scene-04-condensation-wipe",
+      "poster": "/assets/plate-craft-pour.webp",
+      "file": "public/assets/craft-pour.mp4",
+      "url": "/assets/craft-pour.mp4",
+      "format": "mp4",
+      "bytes": 2178095,
+      "crf": 28,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Slow-motion macro cola pour over crystal ice cubes in a fluted glass with crimson and glacial cyan rim lighting",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-original-video": {
+      "id": "flavor-original-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-original.webp",
+      "file": "public/assets/flavor-original.mp4",
+      "url": "/assets/flavor-original.mp4",
+      "format": "mp4",
+      "bytes": 1603133,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of chilled Coca-Cola Original Taste contour bottle and red can surrounded by drifting cold nitrogen vapor",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-zero-sugar-video": {
+      "id": "flavor-zero-sugar-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-zero-sugar.webp",
+      "file": "public/assets/flavor-zero-sugar.mp4",
+      "url": "/assets/flavor-zero-sugar.mp4",
+      "format": "mp4",
+      "bytes": 1018503,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of Coca-Cola Zero Sugar 12 fl oz and 7.5 fl oz cans with glacial cyan rim reflections and mist",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-cherry-video": {
+      "id": "flavor-cherry-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-cherry.webp",
+      "file": "public/assets/flavor-cherry.mp4",
+      "url": "/assets/flavor-cherry.mp4",
+      "format": "mp4",
+      "bytes": 990100,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of Coca-Cola Cherry can beside frosted cherries and ice cubes with cold vapor drift",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    },
+    "flavor-vanilla-video": {
+      "id": "flavor-vanilla-video",
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "poster": "/assets/plate-pack-vanilla.webp",
+      "file": "public/assets/flavor-vanilla.mp4",
+      "url": "/assets/flavor-vanilla.mp4",
+      "format": "mp4",
+      "bytes": 1003853,
+      "crf": 26,
+      "withinBudget": true,
+      "dims": {
+        "width": 1280,
+        "height": 720
+      },
+      "alt": "Living studio portrait of cool lavender-pearl Coca-Cola Vanilla can on crystal ice with drifting mist",
+      "meta": {
+        "width": 1280,
+        "height": 720,
+        "durationSec": 7.917,
+        "fps": "24/1",
+        "codec": "h264",
+        "frames": 190,
+        "keyframes": 1,
+        "maxKeyframeGap": 190
+      }
+    }
+  }
+}

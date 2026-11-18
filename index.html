@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coca-Cola® Ice-Cold | Scroll Into the Chill, Find It Fast</title>
+    <meta
+      name="description"
+      content="Scroll through the ice to your first ice-cold sip. Pick Original Taste, Zero Sugar, Cherry or Vanilla, then find chilled pickup in two taps."
+    />
+    <meta name="theme-color" content="#0B0B0D" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Coca-Cola® Ice-Cold: Scroll Into the Chill" />
+    <meta
+      property="og:description"
+      content="Pick your flavor and pack, then find chilled pickup or cold delivery in two taps."
+    />
+    <!-- DEPLOY STEP: Replace og:image and og:url with absolute production URLs on deploy -->
+    <meta property="og:image" content="https://skikrihassane01.github.io/coca-cola-ice-cold-v3/assets/hero-end.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Frost-beaded Coca-Cola 8 fl oz Contour Glass bottle and chilled 12 fl oz red aluminum can on obsidian ice with vivid Coca-Cola Red rim lighting"
+    />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F40009'/%3E%3Cpath d='M26 14h12l-2 9c3 4 4 9 2 16l-1 11H27l-1-11c-2-7-1-12 2-16l-2-9z' fill='%23FFFFFF'/%3E%3C/svg%3E"
+    />
+
+    <!-- Self-hosted critical font subsets -->
+    <link rel="preload" as="font" type="font/woff2" href="/coca-cola-ice-cold-v3/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/coca-cola-ice-cold-v3/fonts/instrument-sans-latin-wght-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/coca-cola-ice-cold-v3/fonts/instrument-serif-latin-400-italic.woff2" crossorigin />
+
+    <!-- Media-matched hero poster preload (zero unused preload warnings) -->
+    <link rel="preload" as="image" type="image/avif" href="/coca-cola-ice-cold-v3/assets/hero-poster.avif" media="(min-width: 721px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/coca-cola-ice-cold-v3/assets/hero-end-640w.webp" media="(max-width: 720px)" fetchpriority="high" />
+
+    <!-- Instant blurred first paint (tiny inline JPEG) until the real poster arrives -->
+    <style>
+      .hero-poster-picture { background: #0b0b0d url("data:image/jpeg;base64,/9j//gAPTGF2YzYzLjEuMTAyAP/bAEMACAwMDgwOEBAQEBAQExITFBQUExMTExQUFBUVFRkZGRUVFRQUFRUYGBkZGxwbGhoZGhwcHh4eJCQiIioqKzMzPv/EAG8AAAIDAQAAAAAAAAAAAAAAAAUDBAIHBgEBAQEBAQAAAAAAAAAAAAAAAwIBAAQQAAEDBAAGAwEBAAAAAAAAAAECEQMEACESkTETIkGB8KFhMlERAQEBAAICAwEAAAAAAAAAAAEAEQIDMSFhUUEy/8AAEQgAEAAcAwESAAISAAMSAP/aAAwDAQACEQMRAD8AwZOTcqmj3WB8JtLixaFukoaWXZJUwT4w/FuXu3U1SUtFoV5yASCz8yRjjbG0b+RLV4dj8gpkRpJRJus4Yc2+muqapdNPKY1Q9MMUbJCtf9/Xu1sTzjNxyPr58eP9Gw5Qp37gp2ywTjjaZ6mKWQrX09lf12efQYXOLbs73A4G3n9P2fF//9k=") center / cover no-repeat; }
+      @media (max-width: 720px) { .hero-poster-picture { background-image: url("data:image/jpeg;base64,/9j//gAPTGF2YzYzLjEuMTAyAP/bAEMACAwMDgwOEBAQEBAQExITFBQUExMTExQUFBUVFRkZGRUVFRQUFRUYGBkZGxwbGhoZGhwcHh4eJCQiIioqKzMzPv/EAHIAAQEBAQEAAAAAAAAAAAAAAAYEAwUHAQEBAQEBAQAAAAAAAAAAAAADBAEAAgUQAAIBAwIEBwEAAAAAAAAAAAECAxEABCEFIzFRcbGRwVJhIkETEQACAgEEAwEAAAAAAAAAAAABAAIRAxIhgTFhQVEE/8AAEQgAEAAcAwESAAISAAMSAP/aAAwDAQACEQMRAD8A8BrfSGI3xXuLR2nkyWSJTI6r7mA8zaeDbHQpNLwkqCCdSTzAAHW8fVKdlIE25ybe2TNL/ILGEp9T3I9K3diZEECvUmrOQf3StQfGzlKinKOojltxYJ5QSCNvvlpwfohihIHu4kcWjGUqSOhpbDM2pzMWxuJE4DAnQ68wa0tltB9PzNwwnNGzqO7/AP/Z"); } }
+    </style>
+
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Coca-Cola Ice-Cold Flavors & Chilled Packs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Product",
+              "name": "Coca-Cola® Original Taste",
+              "description": "The unmistakable caramel-citrus crispness crafted since 1886.",
+              "brand": { "@type": "Brand", "name": "Coca-Cola" },
+              "nutrition": {
+                "@type": "NutritionInformation",
+                "servingSize": "12 fl oz",
+                "calories": "140 calories",
+                "sugarContent": "39 g"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Product",
+              "name": "Coca-Cola® Zero Sugar",
+              "description": "Full-throttle Original Taste character with zero sugar and zero calories.",
+              "brand": { "@type": "Brand", "name": "Coca-Cola" },
+              "nutrition": {
+                "@type": "NutritionInformation",
+                "servingSize": "12 fl oz",
+                "calories": "0 calories",
+                "sugarContent": "0 g"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Product",
+              "name": "Coca-Cola® Cherry",
+              "description": "Deep dark-cherry brightness layered over classic Coca-Cola® fizz.",
+              "brand": { "@type": "Brand", "name": "Coca-Cola" },
+              "nutrition": {
+                "@type": "NutritionInformation",
+                "servingSize": "12 fl oz",
+                "calories": "150 calories",
+                "sugarContent": "42 g"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Product",
+              "name": "Coca-Cola® Vanilla",
+              "description": "Cool vanilla-bean smoothness balanced by bright, icy carbonation.",
+              "brand": { "@type": "Brand", "name": "Coca-Cola" },
+              "nutrition": {
+                "@type": "NutritionInformation",
+                "servingSize": "12 fl oz",
+                "calories": "150 calories",
+                "sugarContent": "42 g"
+              }
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/coca-cola-ice-cold-v3/assets/index-DYLqd3bO.js"></script>
+    <link rel="modulepreload" crossorigin href="/coca-cola-ice-cold-v3/assets/motion-CunjM523.js">
+    <link rel="stylesheet" crossorigin href="/coca-cola-ice-cold-v3/assets/index-9IglLHpn.css">
+  </head>
+  <body>
+    <div class="skip-links">
+      <a class="skip-link" href="#main-content">Skip to main content</a>
+      <a class="skip-link" href="#showcase">Skip to flavor and pack showcase</a>
+      <a class="skip-link" href="#locator">Skip to chilled store locator</a>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand-lockup" href="#top" aria-label="Coca-Cola Ice-Cold Campaign Home">
+          <svg class="brand-wordmark" viewBox="0 4 180 26" fill="none" aria-hidden="true">
+            <text
+              x="0"
+              y="30"
+              fill="currentColor"
+              font-family="'Instrument Serif', Georgia, serif"
+              font-style="italic"
+              font-size="34"
+              letter-spacing="-0.02em"
+            >
+              Coca&#8209;Cola
+            </text>
+          </svg>
+          <span class="brand-signature">Ice&#8209;Cold</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#showcase">Flavors &amp; Packs</a>
+          <a href="#craft-wipe">Craft &amp; Fizz</a>
+          <a href="#moments">Moments</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="cc-btn cc-btn--primary cc-btn--sm header-cta-desktop cc-btn-magnetic" data-order-open>
+            Find Chilled Near You
+          </button>
+          <button type="button" class="cc-btn cc-btn--primary cc-btn--sm header-cta-mobile" data-order-open>
+            Find Chilled
+          </button>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M2.5 5.5H17.5M2.5 10H17.5M2.5 14.5H17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-nav-panel" id="mobile-nav-panel" aria-label="Mobile navigation" hidden>
+      <a href="#showcase">Flavors &amp; Packs</a>
+      <a href="#craft-wipe">Craft &amp; Fizz</a>
+      <a href="#moments">Moments</a>
+      <a href="#locator">Find Chilled Near You</a>
+    </nav>
+
+    <aside class="chapter-rail" id="chapter-rail" aria-label="Scroll chapters">
+      <div class="chapter-rail-filament" id="chapter-rail-filament" aria-hidden="true"></div>
+      <a class="chapter-rail-link is-active" href="#hero" data-rail-band="0" data-rail-scene="scene-01-hero-approach">
+        <span class="chapter-rail-label">01 Descent</span>
+      </a>
+      <a class="chapter-rail-link" href="#hero" data-rail-band="1" data-rail-scene="scene-02-hero-boundary">
+        <span class="chapter-rail-label">02 Crossing</span>
+      </a>
+      <a class="chapter-rail-link" href="#hero" data-rail-band="2" data-rail-scene="scene-03-hero-settle">
+        <span class="chapter-rail-label">03 Arrival</span>
+      </a>
+      <a class="chapter-rail-link" href="#craft-wipe" data-rail-scene="scene-04-condensation-wipe">
+        <span class="chapter-rail-label">04 Frost</span>
+      </a>
+      <a class="chapter-rail-link" href="#showcase" data-rail-scene="scene-05-flavor-gallery">
+        <span class="chapter-rail-label">05 Flavors</span>
+      </a>
+      <a class="chapter-rail-link" href="#moments" data-rail-scene="scene-06-moments-parallax">
+        <span class="chapter-rail-label">06 Moments</span>
+      </a>
+      <a class="chapter-rail-link" href="#locator" data-rail-scene="scene-07-chilled-finder">
+        <span class="chapter-rail-label">07 Finder</span>
+      </a>
+    </aside>
+
+    <main id="main-content">
+      <!-- SCENE 01–03: Hero Scroll-Cinema Stage -->
+      <section class="hero-section scrub-loading" id="hero" aria-label="Coca-Cola Ice-Cold scroll journey">
+        <div class="hero-sticky">
+          <div class="hero-media-layer">
+            <picture class="hero-poster-picture" id="hero-poster-picture">
+              <source type="image/avif" srcset="/coca-cola-ice-cold-v3/assets/hero-poster.avif" media="(min-width: 721px)" />
+              <source type="image/webp" srcset="/coca-cola-ice-cold-v3/assets/hero-poster.webp" media="(min-width: 721px)" />
+              <source type="image/webp" srcset="/coca-cola-ice-cold-v3/assets/hero-end-640w.webp" media="(max-width: 720px)" />
+              <img
+                id="hero-poster-img"
+                class="hero-poster-img"
+                src="/coca-cola-ice-cold-v3/assets/hero-poster.webp"
+                alt="Chilled Coca-Cola Contour Glass bottle and red can resting on wet dark stone"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+            <video
+              id="hero-video"
+              class="hero-video"
+              preload="none"
+              muted
+              playsinline
+              aria-hidden="true"
+              tabindex="-1"
+            ></video>
+          </div>
+
+          <div class="hero-scrim-left" id="scrim-left" aria-hidden="true"></div>
+          <div class="hero-scrim-bottom" id="scrim-bottom" aria-hidden="true"></div>
+
+          <div class="hero-loading-ring" id="hero-loading-ring" aria-hidden="true">
+            <svg viewBox="0 0 44 44">
+              <circle class="ring-track" cx="22" cy="22" r="20" />
+              <circle class="ring-fill" cx="22" cy="22" r="20" />
+            </svg>
+          </div>
+
+          <div class="hero-stage-inner">
+            <!-- Band 1: Immediately visible at p = 0.00 -->
+            <div class="hero-band hero-band--1" id="scene-01-hero-approach">
+              <p class="cc-eyebrow">ICE&#8209;COLD SINCE 1886</p>
+              <h1 class="cc-display">
+                Crack Open Ice&#8209;Cold <em class="cc-editorial-em">Crispness.</em>
+              </h1>
+              <p class="cc-lead">
+                Signature caramel-citrus fizz served at 36°F–38°F—pick your pack and locate chilled bottles in two taps.
+              </p>
+              <p class="hero-delivery-cue">Chilled Local Pickup · 60-Min Cold Delivery</p>
+              <div class="hero-cta-row">
+                <button type="button" class="cc-btn cc-btn--light cc-btn-magnetic" data-order-open>
+                  Find Chilled Near You
+                </button>
+                <a class="cc-btn cc-btn--ghost" href="#showcase">Explore Flavors &amp; Packs</a>
+              </div>
+            </div>
+
+            <!-- Band 2: Boundary Crossing -->
+            <div class="hero-band hero-band--2" id="scene-02-hero-boundary" aria-hidden="true">
+              <p class="cc-eyebrow">36°F–38°F · 2°C–3°C</p>
+              <h2 class="cc-display">
+                Warm Is Not <em class="cc-editorial-em">an Option.</em>
+              </h2>
+              <p class="cc-lead">
+                Follow the cold through suspended ice crystals down to the sharp micro-bubble snap.
+              </p>
+            </div>
+
+            <!-- Band 3: Arrival Settle -->
+            <div class="hero-band hero-band--3" id="scene-03-hero-settle" aria-hidden="true">
+              <p class="cc-eyebrow">THE FIRST-SIP SNAP</p>
+              <h2 class="cc-display">
+                Break Through <em class="cc-editorial-em">the Frost.</em>
+              </h2>
+              <p class="cc-lead">
+                Four chilled flavors and iconic 1915 contour glass—ready nearby for pickup or express cold delivery.
+              </p>
+              <div class="hero-cta-row">
+                <button type="button" class="cc-btn cc-btn--light cc-btn-magnetic" data-order-open>
+                  Find Chilled Near You
+                </button>
+                <a class="cc-btn cc-btn--ghost" href="#showcase">Explore Flavors &amp; Packs</a>
+              </div>
+            </div>
+
+            <div class="hero-scroll-cue" id="hero-scroll-cue" aria-hidden="true">
+              <span class="hero-scroll-line"></span>
+              <span>Scroll to descend</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 04: Craft, Living Pour & Interactive Frost Wipe (#craft-wipe) -->
+      <section class="craft-section" id="craft-wipe" aria-labelledby="craft-heading">
+        <div class="cc-container craft-grid">
+          <div class="craft-ledger-col">
+            <header class="craft-ledger-header">
+              <p class="cc-eyebrow">CRAFT &amp; FIZZ</p>
+              <h2 class="cc-h2" id="craft-heading">
+                Wipe the Frost. <em class="cc-editorial-em">See the Pour.</em>
+              </h2>
+              <p class="cc-lead">
+                Every curve of glass and burst of carbonation is built for one thing: an unmistakable ice&#8209;cold first sip.
+              </p>
+            </header>
+
+            <div class="craft-ledger-wrap">
+              <div class="craft-filament-track" aria-hidden="true">
+                <svg class="craft-bottle-svg" viewBox="0 0 40 120" fill="none">
+                  <path
+                    id="craft-bottle-path"
+                    class="craft-bottle-path"
+                    d="M15 4h10v7l-2 5c4 10 8 20 8 34 0 11-4 17-4 27 0 11 4 21 4 31v7H9v-7c0-10 4-20 4-31 0-10-4-16-4-27 0-14 4-24 8-34l-2-5V4z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <div class="craft-filament-line">
+                  <div class="craft-filament-fill" id="craft-filament-fill"></div>
+                </div>
+              </div>
+
+              <ol class="milestone-list" id="milestone-list" aria-label="Coca-Cola craft and fizz milestones"></ol>
+            </div>
+          </div>
+
+          <div class="craft-stage-col">
+            <div class="frost-stage" id="frost-stage">
+              <picture>
+                <source type="image/avif" srcset="/coca-cola-ice-cold-v3/assets/plate-craft-pour.avif" />
+                <source type="image/webp" media="(max-width: 720px)" srcset="/coca-cola-ice-cold-v3/assets/plate-craft-pour-640w.webp" />
+                <img
+                  class="frost-pour-poster"
+                  src="/coca-cola-ice-cold-v3/assets/plate-craft-pour.webp"
+                  alt="Crimson cola pouring over faceted ice, close macro with cool ice-cyan highlights"
+                  width="1376"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <video
+                id="craft-pour-video"
+                class="frost-pour-video"
+                data-src="/coca-cola-ice-cold-v3/assets/craft-pour.mp4"
+                preload="none"
+                muted
+                loop
+                playsinline
+                aria-hidden="true"
+                tabindex="-1"
+              ></video>
+
+              <canvas
+                id="frost-canvas"
+                class="frost-canvas"
+                aria-label="Interactive condensation frost layer over chilled Coca-Cola pour"
+              ></canvas>
+
+              <div class="frost-hud">
+                <div class="frost-hud-meta">
+                  <span class="frost-affordance" id="frost-affordance">Drag to clear frost</span>
+                  <span class="frost-progress" id="frost-progress" aria-live="polite">0% clear</span>
+                  <span class="frost-status" id="frost-status" aria-live="polite">36°F–38°F Frost Layer</span>
+                </div>
+                <button
+                  type="button"
+                  class="cc-btn cc-btn--ghost cc-btn--sm"
+                  id="frost-toggle-btn"
+                  aria-pressed="false"
+                >
+                  Wipe Frost Clean
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 05: Full-Bleed Crossfading Flavor Theatre (#showcase) -->
+      <section class="showcase-section" id="showcase" data-flavor="original" aria-labelledby="showcase-heading">
+        <div class="showcase-pin" id="showcase-pin">
+          <div class="showcase-backdrop" aria-hidden="true">
+            <div class="showcase-media-stage" id="showcase-media-stage"></div>
+            <div class="showcase-scrim-left"></div>
+            <div class="showcase-scrim-bottom"></div>
+          </div>
+
+          <div class="showcase-foreground">
+            <div class="showcase-editorial-col">
+              <header class="showcase-header-compact">
+                <p class="cc-eyebrow">PICK YOUR POUR</p>
+                <h2 class="cc-h2" id="showcase-heading">
+                  Four Flavors. <em class="cc-editorial-em">Four Chilled Formats.</em>
+                </h2>
+                <p class="showcase-subhead">
+                  Switch flavor or pack format to preview tasting notes and nutrition. Your pick syncs straight to local pickup.
+                </p>
+              </header>
+
+              <div class="flavor-tablist" role="tablist" aria-label="Choose Coca-Cola flavor" id="flavor-tablist"></div>
+              <div class="format-group" role="group" aria-label="Choose pack format" id="format-group"></div>
+
+              <div id="showcase-spec-panel" role="tabpanel" aria-labelledby="tab-original">
+                <p class="sku-overline" id="sku-overline">01 · ICONIC ORIGINAL</p>
+                <h3 class="sku-title" id="sku-title">Coca-Cola® Original Taste</h3>
+                <p class="sku-tagline" id="sku-tagline">
+                  The unmistakable caramel-citrus crispness crafted since 1886.
+                </p>
+                <p class="sku-tasting-line" id="sku-tasting-line">
+                  Crisp Caramel Depth · Bright Citrus Lift · High Micro-Bubble Bite
+                </p>
+
+                <div class="sku-metrics-strip" aria-label="Serving nutrition summary">
+                  <div>
+                    <span class="sku-metric-val" id="sku-metric-cal">140</span>
+                    <span class="sku-metric-label">Calories</span>
+                  </div>
+                  <div>
+                    <span class="sku-metric-val"><span id="sku-metric-sugar">39</span>g</span>
+                    <span class="sku-metric-label">Sugars</span>
+                  </div>
+                  <div>
+                    <span class="sku-metric-val"><span id="sku-metric-oz">12</span> fl oz</span>
+                    <span class="sku-metric-label">Serve temp 37°F</span>
+                  </div>
+                </div>
+
+                <p class="sku-pack-line" id="sku-pack-line">
+                  12-Pack Fridge Mate (12 fl oz each)
+                  <span class="sku-pack-sub" id="sku-pack-sub">
+                    Everyday ice-cold staple · Serve at 36°F–38°F (2°C–3°C) over cracked ice
+                  </span>
+                </p>
+
+                <div class="sku-actions">
+                  <button
+                    type="button"
+                    class="cc-btn cc-btn--primary cc-btn-magnetic"
+                    id="showcase-order-btn"
+                    data-order-open
+                  >
+                    Order Ice-Cold Now
+                  </button>
+                  <a class="cc-link-action" href="#locator" data-locator-focus>Select for Pickup</a>
+                  <button
+                    type="button"
+                    class="cc-link-action"
+                    id="showcase-nutrition-toggle"
+                    aria-expanded="false"
+                    aria-controls="showcase-nutrition-panel"
+                  >
+                    Show nutrition
+                  </button>
+                </div>
+
+                <div class="nutrition-disclosure">
+                  <div class="nutrition-panel" id="showcase-nutrition-panel" hidden>
+                    <p>
+                      <strong id="sku-summary-badge">140 Cal · 39g Total Sugars</strong>:
+                      <span id="sku-nutrition-facts">140 Calories · 0g Fat · 45mg Sodium · 39g Total Sugars · 34mg Caffeine</span>
+                    </p>
+                    <p id="sku-ingredients"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 06: Asymmetric Editorial Triptych (#moments) -->
+      <section class="moments-section" id="moments" aria-labelledby="moments-heading">
+        <div class="cc-container">
+          <header class="moments-header">
+            <p class="cc-eyebrow">MADE FOR THE TABLE</p>
+            <h2 class="cc-h2" id="moments-heading">
+              Three Moments. <em class="cc-editorial-em">One Unmistakable Chill.</em>
+            </h2>
+            <p class="cc-lead">
+              Pick the moment you are stocking for. We load the matched pack straight into your chilled finder.
+            </p>
+          </header>
+
+          <div class="moments-triptych" id="moments-triptych"></div>
+        </div>
+      </section>
+
+      <!-- SCENE 07: Chilled Pack Finder (#locator) -->
+      <section class="locator-section" id="locator" aria-labelledby="locator-heading">
+        <div class="cc-container locator-grid">
+          <div class="locator-controls-col">
+            <p class="cc-eyebrow">CHILLED PACK FINDER</p>
+            <h2 class="cc-h2" id="locator-heading">
+              Get It Ice&#8209;Cold <em class="cc-editorial-em">Now.</em>
+            </h2>
+            <p class="cc-lead">
+              Enter your ZIP code or use your location to check chilled pickup, 60-minute cold delivery, or variety drops.
+            </p>
+            <p class="locator-preview-notice">
+              Interactive campaign preview — sample cooler availability shown below; confirm live store hours and retail pricing at local checkout.
+            </p>
+
+            <div class="selected-pack-strip">
+              <span class="selected-pack-label">Selected Pack</span>
+              <span class="selected-pack-value" id="locator-selected-pack">
+                Coca-Cola® Original Taste — 12 fl oz Can (12-Pack)
+              </span>
+            </div>
+
+            <div class="locator-select-grid">
+              <div class="field-group">
+                <label class="field-label" for="locator-flavor">Flavor</label>
+                <select class="cc-select" id="locator-flavor"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="locator-format">Pack format</label>
+                <select class="cc-select" id="locator-format"></select>
+              </div>
+            </div>
+
+            <form class="locator-form" id="locator-form" novalidate>
+              <div class="field-group">
+                <label class="field-label" for="locator-zip">ZIP code or city</label>
+                <input
+                  class="cc-input"
+                  id="locator-zip"
+                  name="zip"
+                  type="text"
+                  inputmode="search"
+                  autocomplete="postal-code"
+                  placeholder="Enter 5-digit ZIP (e.g., 30301)"
+                />
+              </div>
+
+              <div class="locator-form-actions">
+                <button type="submit" class="cc-btn cc-btn--primary cc-btn-magnetic">
+                  Find Chilled Near You
+                </button>
+                <button type="button" class="cc-btn cc-btn--ghost" id="locator-geolocate">
+                  Use My Location
+                </button>
+              </div>
+
+              <div class="sample-cities" id="sample-cities">
+                <span>Try a sample city:</span>
+              </div>
+            </form>
+          </div>
+
+          <div class="locator-results-col">
+            <div class="fulfillment-tablist" role="tablist" aria-label="Fulfillment mode" id="fulfillment-tablist">
+              <button
+                type="button"
+                class="fulfillment-tab"
+                role="tab"
+                id="mode-pickup"
+                data-mode="pickup"
+                aria-selected="true"
+              >
+                Chilled Nearby Pickup
+              </button>
+              <button
+                type="button"
+                class="fulfillment-tab"
+                role="tab"
+                id="mode-delivery"
+                data-mode="delivery"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Express Cold Delivery
+              </button>
+              <button
+                type="button"
+                class="fulfillment-tab"
+                role="tab"
+                id="mode-drop"
+                data-mode="drop"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Variety Pack Drop
+              </button>
+            </div>
+
+            <div class="locator-status-region" id="locator-status-region" aria-live="polite">
+              <p class="locator-status-heading" id="locator-status-heading">
+                Ready to check local chilled coolers
+              </p>
+              <p class="locator-status-support" id="locator-status-support">
+                Enter a 5-digit ZIP code, tap Use My Location, or select a sample city above.
+              </p>
+              <p class="locator-status-disclaimer" id="locator-status-disclaimer" hidden></p>
+              <div class="hero-cta-row" id="locator-status-actions" hidden>
+                <button type="button" class="cc-link-action" id="locator-status-action-btn"></button>
+              </div>
+            </div>
+
+            <ul class="locator-results-list" id="locator-results-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quick-Locator Slide-Over Drawer -->
+    <dialog class="quick-drawer" id="quick-locator-dialog" aria-labelledby="quick-drawer-title">
+      <div class="drawer-inner">
+        <div class="drawer-head">
+          <h2 class="drawer-title" id="quick-drawer-title">Find it ice&#8209;cold</h2>
+          <button
+            type="button"
+            class="drawer-close"
+            id="quick-drawer-close"
+            aria-label="Close chilled finder"
+          >
+            &times;
+          </button>
+        </div>
+
+        <p class="drawer-helper">
+          Your pick is already loaded. Add a ZIP to see coolers near you.
+        </p>
+
+        <div class="selected-pack-strip">
+          <span class="selected-pack-label">Selected Pack</span>
+          <span class="selected-pack-value" id="drawer-selected-pack">
+            Coca-Cola® Original Taste — 12 fl oz Can (12-Pack)
+          </span>
+        </div>
+
+        <div class="locator-select-grid">
+          <div class="field-group">
+            <label class="field-label" for="drawer-flavor">Flavor</label>
+            <select class="cc-select" id="drawer-flavor"></select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="drawer-format">Pack format</label>
+            <select class="cc-select" id="drawer-format"></select>
+          </div>
+        </div>
+
+        <form class="locator-form" id="drawer-form" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="drawer-zip">ZIP code or city</label>
+            <input
+              class="cc-input"
+              id="drawer-zip"
+              name="zip"
+              type="text"
+              inputmode="search"
+              autocomplete="postal-code"
+              placeholder="Enter 5-digit ZIP (e.g., 30301)"
+            />
+          </div>
+          <div class="locator-form-actions">
+            <button type="submit" class="cc-btn cc-btn--primary">Find Chilled Near You</button>
+          </div>
+          <div class="sample-cities" id="drawer-sample-cities"></div>
+        </form>
+
+        <div class="locator-status-region" id="drawer-status-region" aria-live="polite">
+          <p class="locator-status-heading" id="drawer-status-heading">
+            Ready to check local chilled coolers
+          </p>
+          <p class="locator-status-support" id="drawer-status-support">
+            Enter a 5-digit ZIP code, tap Use My Location, or select a sample city above.
+          </p>
+        </div>
+
+        <ul class="locator-results-list" id="drawer-results-list"></ul>
+      </div>
+    </dialog>
+
+    <!-- Mobile Thumb-Zone Quick-Bar -->
+    <div class="mobile-thumb-bar" id="mobile-thumb-bar" aria-label="Quick chilled pack selection">
+      <span class="mobile-thumb-label" id="mobile-thumb-label">
+        Selected: Original Taste · 12 fl oz Can
+      </span>
+      <button type="button" class="cc-btn cc-btn--primary cc-btn--sm" data-order-open>
+        Find Chilled Near You
+      </button>
+    </div>
+
+    <!-- Broadsheet Footer -->
+    <footer class="site-footer" id="footer">
+      <div class="cc-container">
+        <div class="footer-top">
+          <p class="footer-tagline">Coca&#8209;Cola® — Ice&#8209;Cold Refreshment Since 1886.</p>
+          <a class="cc-link-action" href="#top">Back to top ↑</a>
+        </div>
+
+        <nav class="footer-cols" aria-label="Footer navigation" id="footer-nav"></nav>
+
+        <div class="footer-disclosures">
+          <div class="disclosure-block" id="nutrition-info">
+            <h3>Nutrition &amp; Ingredients Summary</h3>
+            <p>
+              Full nutrition facts and ingredient disclosures vary slightly by container size and regional bottling. For Coca-Cola® Zero Sugar, every standard pack size contains 0 calories and 0g sugar. Always refer to the physical bottle or can label for exact allergen and nutrition information.
+            </p>
+          </div>
+          <div class="disclosure-block" id="accessibility-info">
+            <h3>Accessibility Statement</h3>
+            <p>
+              This campaign experience targets WCAG 2.1 AA contrast, full keyboard navigation, visible focus indicators, and reduced-motion support across mobile and desktop viewports.
+            </p>
+          </div>
+        </div>
+
+        <p class="footer-trademark">
+          Coca-Cola®, Coca-Cola® Zero Sugar, Coca-Cola® Cherry, Coca-Cola® Vanilla, and the Contour Bottle design are trademarks of The Coca-Cola Company. Interactive campaign concept—check local retailers for live stock, assortment, and pricing.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Fine-pointer cursor aura -->
+    <div class="cursor-aura" id="cursor-aura" aria-hidden="true">
+      <div class="cursor-ring"></div>
+    </div>
+
+  </body>
+</html>
