@@ -18,7 +18,6 @@ export function initHeroScene() {
   const band3 = document.getElementById('scene-03-hero-settle');
   const scrimLeft = document.getElementById('scrim-left');
   const scrimBottom = document.getElementById('scrim-bottom');
-  const railNodes = [...document.querySelectorAll('.chapter-rail-link[data-rail-band]')];
 
   if (!hero || !video) return null;
 
@@ -74,12 +73,9 @@ export function initHeroScene() {
     const activeBand = p < 0.30 ? 0 : p < 0.64 ? 1 : 2;
     if (activeBand !== last.activeBand) {
       last.activeBand = activeBand;
-      railNodes.forEach((node) => {
-        const idx = Number(node.dataset.railBand);
-        if (hero.getBoundingClientRect().bottom > innerHeight * 0.35) {
-          node.classList.toggle('is-active', idx === activeBand);
-        }
-      });
+      // The chapter rail has ONE writer (ui/chrome.js). Hero only publishes its band.
+      hero.dataset.activeBand = String(activeBand);
+      window.dispatchEvent(new CustomEvent('cc:hero-band', { detail: { band: activeBand } }));
     }
   }
 

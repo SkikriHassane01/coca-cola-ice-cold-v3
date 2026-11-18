@@ -134,10 +134,10 @@
   --grid-columns-active: 4;
   --grid-gutter: 1rem;
   --grid-margin: 1.25rem;
+  --page-gutter: var(--grid-margin);
   --container-max: 85rem;        /* 1360px editorial stage */
   --container-wide: 90rem;       /* 1440px full-bleed anchor */
   --container-reading: 46rem;    /* ~65ch max line width */
-  --showcase-rail-safe-right: clamp(1.25rem, 4.5vw, 5.5rem); /* Guarantees zero rail overlap */
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -332,6 +332,14 @@
   :root {
     --grid-gutter: 2rem;
     --grid-margin: clamp(2rem, 4.5vw, 4.5rem);
+  }
+}
+
+/* One symmetric page gutter for header, hero, sections and footer.
+   >= 1200px the fixed chapter rail needs ~3.5rem each side so the page stays centred AND clear of the rail. */
+@media (min-width: 75rem) {
+  :root {
+    --page-gutter: max(var(--grid-margin), 3.5rem);
   }
 }
 

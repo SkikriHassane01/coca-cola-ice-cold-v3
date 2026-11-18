@@ -94,22 +94,37 @@ export function initChrome() {
     { el: document.getElementById('footer'), scene: 'scene-07-chilled-finder' },
   ].filter((s) => s.el);
 
-  const updateRailBelowHero = () => {
-    if (!hero || hero.getBoundingClientRect().bottom > innerHeight * 0.45) return;
-    const midY = innerHeight * 0.45;
-    let activeScene = trackedSections[0]?.scene;
-    for (const item of trackedSections) {
-      if (item.el.getBoundingClientRect().top <= midY) {
-        activeScene = item.scene;
+  // Chapter rail: single source of truth. Exactly ONE link is active at any scroll position.
+  // Inside the hero pin it follows the hero band (published by scenes/hero.js on <section id="hero">);
+  // below the hero it follows the last tracked section whose top passed 45% of the viewport.
+  const heroBandLinks = railLinks.filter((l) => l.dataset.railBand !== undefined);
+  const updateRail = () => {
+    if (!railLinks.length) return;
+    let activeLink = null;
+    const inHero = !hero || hero.getBoundingClientRect().bottom > innerHeight * 0.45;
+    if (inHero) {
+      const band = String(hero?.dataset.activeBand ?? '0');
+      activeLink = heroBandLinks.find((l) => l.dataset.railBand === band) || heroBandLinks[0];
+    } else {
+      const midY = innerHeight * 0.45;
+      let activeScene = trackedSections[0]?.scene;
+      for (const item of trackedSections) {
+        if (item.el.getBoundingClientRect().top <= midY) activeScene = item.scene;
       }
+      activeLink =
+        railLinks.find((l) => l.dataset.railBand === undefined && l.dataset.railScene === activeScene) || null;
     }
-    if (!activeScene) return;
     railLinks.forEach((link) => {
-      link.classList.toggle('is-active', link.dataset.railScene === activeScene);
+      const on = link === activeLink;
+      link.classList.toggle('is-active', on);
+      if (on) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
     });
   };
-  addEventListener('scroll', updateRailBelowHero, { passive: true });
-  updateRailBelowHero();
+  addEventListener('scroll', updateRail, { passive: true });
+  addEventListener('resize', updateRail, { passive: true });
+  addEventListener('cc:hero-band', updateRail);
+  updateRail();
 
   // Cursor-lit crimson aura + subtle magnetic CTAs (fine pointer + motion allowed only)
   const aura = document.getElementById('cursor-aura');
