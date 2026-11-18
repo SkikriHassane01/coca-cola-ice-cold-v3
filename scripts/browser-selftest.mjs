@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const PORT = 4185;
-const URL = `http://127.0.0.1:${PORT}/`;
+const URL = `http://127.0.0.1:${PORT}${process.env.BASE_PATH || '/'}`;
 const CHROME_PATH =
   process.env.CHROME_PATH ||
   '/home/hassane/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome';
