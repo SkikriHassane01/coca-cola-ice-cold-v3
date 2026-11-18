@@ -6,6 +6,12 @@ export function connectionBlocksMedia() {
   return !!c && (c.saveData === true || /(^|-)2g$/.test(c.effectiveType || ''));
 }
 
+/** Slow links keep the small lite tier and skip the full-quality swap. */
+export function connectionBlocksUpgrade() {
+  const c = navigator.connection;
+  return !!c && /(^|-)3g$/.test(c.effectiveType || '');
+}
+
 const BAND_RAMP = 0.02;
 
 export function initHeroScene() {
@@ -114,22 +120,29 @@ export function initHeroScene() {
     video,
     hero,
     src: MEDIA_MANIFEST.heroVideo.src,
+    srcLite: MEDIA_MANIFEST.heroVideo.srcLite,
+    bytesLite: MEDIA_MANIFEST.heroVideo.bytesLite,
+    upgradeBlocked: connectionBlocksUpgrade,
     poster: MEDIA_MANIFEST.heroPoster.webp,
     bytes: MEDIA_MANIFEST.heroVideo.bytes,
     ring,
     blocked: connectionBlocksMedia,
-    deferUntilIdle: true,
-    idleDelayMs: 1400,
+    // The lite tier is small (~0.6 MB): start it as soon as the poster is on screen, no idle wait.
+    deferUntilIdle: false,
     onProgress: (p) => {
       updateBands(p);
       if (typeof window !== 'undefined') {
         window.__CC_HERO__ = {
           state: engine.state,
           progress: p,
-          currentTime: video.currentTime,
-          duration: video.duration,
+          currentTime: engine.video.currentTime,
+          duration: engine.video.duration,
+          tier: engine.tier,
         };
       }
+    },
+    onTier: () => {
+      if (typeof window !== 'undefined' && window.__CC_HERO__) window.__CC_HERO__.tier = engine.tier;
     },
     onState: (s) => {
       syncStateUI(s);
@@ -137,8 +150,9 @@ export function initHeroScene() {
         window.__CC_HERO__ = {
           state: s,
           progress: engine.shown,
-          currentTime: video.currentTime,
-          duration: video.duration,
+          currentTime: engine.video.currentTime,
+          duration: engine.video.duration,
+          tier: engine.tier,
         };
       }
     },

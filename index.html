@@ -34,8 +34,14 @@
     <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-latin-400-italic.woff2" crossorigin />
 
     <!-- Media-matched hero poster preload (zero unused preload warnings) -->
-    <link rel="preload" as="image" href="/assets/hero-poster.webp" media="(min-width: 721px)" />
-    <link rel="preload" as="image" href="/assets/hero-end-640w.webp" media="(max-width: 720px)" />
+    <link rel="preload" as="image" type="image/avif" href="/assets/hero-poster.avif" media="(min-width: 721px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/assets/hero-end-640w.webp" media="(max-width: 720px)" fetchpriority="high" />
+
+    <!-- Instant blurred first paint (tiny inline JPEG) until the real poster arrives -->
+    <style>
+      .hero-poster-picture { background: #0b0b0d url("data:image/jpeg;base64,/9j//gAPTGF2YzYzLjEuMTAyAP/bAEMACAwMDgwOEBAQEBAQExITFBQUExMTExQUFBUVFRkZGRUVFRQUFRUYGBkZGxwbGhoZGhwcHh4eJCQiIioqKzMzPv/EAG8AAAIDAQAAAAAAAAAAAAAAAAUDBAIHBgEBAQEBAQAAAAAAAAAAAAAAAwIBAAQQAAEDBAAGAwEBAAAAAAAAAAECEQMEACESkTETIkGB8KFhMlERAQEBAAICAwEAAAAAAAAAAAEAEQIDMSFhUUEy/8AAEQgAEAAcAwESAAISAAMSAP/aAAwDAQACEQMRAD8AwZOTcqmj3WB8JtLixaFukoaWXZJUwT4w/FuXu3U1SUtFoV5yASCz8yRjjbG0b+RLV4dj8gpkRpJRJus4Yc2+muqapdNPKY1Q9MMUbJCtf9/Xu1sTzjNxyPr58eP9Gw5Qp37gp2ywTjjaZ6mKWQrX09lf12efQYXOLbs73A4G3n9P2fF//9k=") center / cover no-repeat; }
+      @media (max-width: 720px) { .hero-poster-picture { background-image: url("data:image/jpeg;base64,/9j//gAPTGF2YzYzLjEuMTAyAP/bAEMACAwMDgwOEBAQEBAQExITFBQUExMTExQUFBUVFRkZGRUVFRQUFRUYGBkZGxwbGhoZGhwcHh4eJCQiIioqKzMzPv/EAHIAAQEBAQEAAAAAAAAAAAAAAAYEAwUHAQEBAQEBAQAAAAAAAAAAAAADBAEAAgUQAAIBAwIEBwEAAAAAAAAAAAECAxEABCEFIzFRcbGRwVJhIkETEQACAgEEAwEAAAAAAAAAAAABAAIRAxIhgTFhQVEE/8AAEQgAEAAcAwESAAISAAMSAP/aAAwDAQACEQMRAD8A8BrfSGI3xXuLR2nkyWSJTI6r7mA8zaeDbHQpNLwkqCCdSTzAAHW8fVKdlIE25ybe2TNL/ILGEp9T3I9K3diZEECvUmrOQf3StQfGzlKinKOojltxYJ5QSCNvvlpwfohihIHu4kcWjGUqSOhpbDM2pzMWxuJE4DAnQ68wa0tltB9PzNwwnNGzqO7/AP/Z"); } }
+    </style>
 
     <link rel="stylesheet" href="/src/styles/main.css" />
 

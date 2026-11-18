@@ -33,6 +33,8 @@ describe('V3 Data Catalog & Media Manifest', () => {
     expect(MEDIA_MANIFEST.mobileFrames).toBeUndefined();
     expect(MEDIA_MANIFEST.craftPour.video).toBe('/assets/craft-pour.mp4');
     expect(MEDIA_MANIFEST.heroVideo.src).toBe('/assets/hero-scrub.mp4');
+    expect(MEDIA_MANIFEST.heroVideo.srcLite).toBe('/assets/hero-scrub-lite.mp4');
+    expect(MEDIA_MANIFEST.heroVideo.bytesLite).toBeLessThan(MEDIA_MANIFEST.heroVideo.bytes);
   });
 
   it('contains zero fabricated prices or banned orange/amber/gold words', () => {

@@ -86,9 +86,10 @@ async function run() {
       await page.waitForTimeout(150);
 
       // Verify zero eager MP4 at initial load / first paint
-      const mp4AtLoad = allMp4Reqs.length;
-      assert(mp4AtLoad === 0, `${vp.name}: expected 0 mp4 requests at initial load, got ${mp4AtLoad}`);
-      pass(`${vp.name}: hero video deferred past initial paint (mp4AtLoad=0)`);
+      // Only the small lite hero tier may start right after the poster; nothing heavy at first paint.
+      const mp4AtLoad = allMp4Reqs.filter((r) => !r.url.includes('hero-scrub-lite.mp4'));
+      assert(mp4AtLoad.length === 0, `${vp.name}: expected only hero-scrub-lite.mp4 at initial load, got ${mp4AtLoad.map((r) => r.url)}`);
+      pass(`${vp.name}: only the small hero lite tier loads at first paint (no heavy mp4)`);
 
       // Verify H1 visible immediately at p = 0
       const h1Check = await page.evaluate(() => {
@@ -118,6 +119,16 @@ async function run() {
         timeout: 15000,
       });
       pass(`${vp.name}: hero reached scrub-ready`);
+
+      // Full-quality tier is swapped in the background after the lite tier is scrubbing.
+      await page.waitForFunction(() => window.__CC_HERO__?.tier === 'hd', { timeout: 20000 });
+      const swapped = await page.evaluate(() => {
+        const vids = document.querySelectorAll('#hero video');
+        const v = document.getElementById('hero-video');
+        return { count: vids.length, hasId: !!v, ready: v?.readyState, w: v?.videoWidth };
+      });
+      assert(swapped.count === 1 && swapped.hasId && swapped.w === 1280, `${vp.name}: HD swap left ${JSON.stringify(swapped)}`);
+      pass(`${vp.name}: HD tier swapped in (one hero video, ${swapped.w}px wide)`);
 
       const scrollMax = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
 

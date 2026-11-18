@@ -35,6 +35,11 @@ export class ScrollScrubEngine {
     this.hero = o.hero;
     this.stage = o.stage || o.hero;
     this.src = o.src;
+    // Optional small first tier: scrubbing starts on it, the full-quality `src` is swapped in later.
+    this.srcLite = o.srcLite || '';
+    this.bytesLite = o.bytesLite || 0;
+    this.upgradeBlocked = o.upgradeBlocked || (() => false);
+    this.tier = this.srcLite ? 'lite' : 'hd';
     this.poster = o.poster || '';
     this.bytes = o.bytes || 0;
     this.ring = o.ring || null;
@@ -47,6 +52,7 @@ export class ScrollScrubEngine {
     this.stallMs = o.stallMs ?? 20000;
     this.onProgress = o.onProgress || null;
     this.onState = o.onState || null;
+    this.onTier = o.onTier || null;
 
     this.target = 0;
     this.shown = 0;
@@ -66,6 +72,8 @@ export class ScrollScrubEngine {
     this._wanted = 0;
     this._lastReported = -1;
     this._objectUrl = null;
+    this._upgradeStarted = false;
+    this._upgradeTimer = null;
     this._abort = null;
     this._mqls = [];
     this._io = null;
@@ -105,6 +113,7 @@ export class ScrollScrubEngine {
     if (this._abort) this._abort.abort();
     if (this._objectUrl) URL.revokeObjectURL(this._objectUrl);
     clearTimeout(this._busyTimer);
+    clearTimeout(this._upgradeTimer);
   }
 
   _onVideoError() {
@@ -250,13 +259,14 @@ export class ScrollScrubEngine {
     }
   }
 
-  async _fetchBlob() {
+  /** Download one file as a Blob; the progress ring follows it when `ring` is true. */
+  async _download(url, expectedBytes, ring) {
     this._abort = new AbortController();
     let dog = setTimeout(() => this._abort.abort(), this.stallMs);
-    const res = await fetch(this.src, { priority: 'low', signal: this._abort.signal });
+    const res = await fetch(url, { priority: 'low', signal: this._abort.signal });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
-    const total = Number(res.headers.get('Content-Length')) || this.bytes;
+    const total = Number(res.headers.get('Content-Length')) || expectedBytes;
     let blob;
     if (res.body && total) {
       const reader = res.body.getReader();
@@ -271,7 +281,7 @@ export class ScrollScrubEngine {
         chunks.push(value);
         got += value.length;
         const now = performance.now();
-        if (now - lastRing > 100) {
+        if (ring && now - lastRing > 100) {
           lastRing = now;
           this._setRing(Math.min(1, got / total));
         }
@@ -281,7 +291,13 @@ export class ScrollScrubEngine {
       blob = await res.blob();
     }
     clearTimeout(dog);
-    this._setRing(1);
+    if (ring) this._setRing(1);
+    return blob;
+  }
+
+  async _fetchBlob() {
+    const first = this.srcLite || this.src;
+    const blob = await this._download(first, this.srcLite ? this.bytesLite : this.bytes, true);
 
     this._objectUrl = URL.createObjectURL(blob);
     this.video.src = this._objectUrl;
@@ -297,6 +313,72 @@ export class ScrollScrubEngine {
     this._wanted = this.shown * this.video.duration;
     this._requestSeek(this._wanted);
     this._kick();
+    if (this.srcLite) this._scheduleUpgrade();
+  }
+
+  /** After the lite tier is scrubbing, fetch the full-quality file in the background (never blocks scrubbing). */
+  _scheduleUpgrade() {
+    if (this._upgradeStarted || this.upgradeBlocked()) return;
+    const go = () => this._upgrade().catch(() => {});
+    this._upgradeTimer = setTimeout(() => {
+      if (typeof requestIdleCallback === 'function') requestIdleCallback(go, { timeout: 2000 });
+      else go();
+    }, 300);
+  }
+
+  async _upgrade() {
+    if (this._upgradeStarted || this.tier === 'hd') return;
+    this._upgradeStarted = true;
+    const blob = await this._download(this.src, this.bytes, false);
+    if (this.state !== 'ready' && this.state !== 'loading') return;
+    const url = URL.createObjectURL(blob);
+    const old = this.video;
+    const next = document.createElement('video');
+    next.className = old.className;
+    next.muted = true;
+    next.playsInline = true;
+    next.preload = 'auto';
+    for (const a of ['aria-hidden', 'tabindex']) {
+      if (old.hasAttribute(a)) next.setAttribute(a, old.getAttribute(a));
+    }
+    next.src = url;
+    old.after(next);
+    try {
+      await new Promise((resolve, reject) => {
+        next.addEventListener('loadedmetadata', resolve, { once: true });
+        next.addEventListener('error', () => reject(new Error('decode')), { once: true });
+        next.load();
+      });
+      // Show the same frame on the new element before it replaces the old one (no flash, no jump).
+      const t = Math.max(0, Math.min(next.duration - 0.001, this._wanted || old.currentTime || 0));
+      await new Promise((resolve) => {
+        const done = () => resolve();
+        next.addEventListener('seeked', done, { once: true });
+        setTimeout(done, 1500);
+        next.currentTime = t;
+      });
+    } catch (e) {
+      next.remove();
+      URL.revokeObjectURL(url);
+      throw e;
+    }
+    old.removeEventListener('seeked', this._onSeeked);
+    old.removeEventListener('error', this._onVideoError);
+    const id = old.id;
+    old.remove();
+    old.removeAttribute('src');
+    if (id) next.id = id;
+    if (this._objectUrl) URL.revokeObjectURL(this._objectUrl);
+    this._objectUrl = url;
+    this.video = next;
+    this.tier = 'hd';
+    next.addEventListener('seeked', this._onSeeked);
+    next.addEventListener('error', this._onVideoError);
+    this._busy = false;
+    clearTimeout(this._busyTimer);
+    this._requestSeek(this._wanted);
+    this._kick();
+    if (this.onTier) this.onTier('hd');
   }
 
   _fail() {

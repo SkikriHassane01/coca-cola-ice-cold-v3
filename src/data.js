@@ -11,7 +11,9 @@ export const MEDIA_MANIFEST = {
   heroVideo: {
     id: 'hero-scrub-video',
     src: asset('/assets/hero-scrub.mp4'),
-    bytes: 5529241,
+    bytes: 2220608,
+    srcLite: asset('/assets/hero-scrub-lite.mp4'),
+    bytesLite: 598841,
     width: 1280,
     height: 720,
     durationSec: 7.917,
