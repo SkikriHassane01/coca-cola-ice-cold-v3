@@ -2,7 +2,7 @@
 /**
  * perf-bench.mjs — measure load speed of a built site on a throttled network (headless Chromium).
  *
- *   node scripts/perf-bench.mjs [--dir dist] [--base /] [--profile slow4g|fast3g|slow3g|none] [--runs 1]
+ *   node scripts/perf-bench.mjs [--dir dist] [--base /] [--profile slow4g|fast3g|slow3g|none] [--runs 1] [--url https://live-site/]
  *
  * Reports: transferred bytes, first visual (LCP), time until the hero scrub is ready
  * (window.__CC_HERO__.state === 'ready'), console errors and failed requests.
@@ -17,6 +17,7 @@ const DIR = flag('dir', 'dist');
 const BASE = flag('base', '/');
 const PROFILE = flag('profile', 'slow4g');
 const RUNS = Number(flag('runs', 1));
+const LIVE = flag('url', '');
 const PORT = Number(flag('port', 4190));
 const CHROME_PATH = process.env.CHROME_PATH || '/home/hassane/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome';
 
@@ -37,7 +38,7 @@ function startPreview() {
   });
 }
 
-const preview = await startPreview();
+const preview = LIVE ? { kill() {} } : await startPreview();
 let failed = false;
 try {
   const browser = await chromium.launch({ executablePath: CHROME_PATH, headless: true });
@@ -70,7 +71,7 @@ try {
     });
 
     const t0 = Date.now();
-    await page.goto(`http://127.0.0.1:${PORT}${BASE}`, { waitUntil: 'load', timeout: 180000 });
+    await page.goto(LIVE || `http://127.0.0.1:${PORT}${BASE}`, { waitUntil: 'load', timeout: 180000 });
     const loadMs = Date.now() - t0;
     // Simulate a visitor who starts scrolling right away (this also wakes the deferred hero fetch)
     await page.evaluate(() => window.scrollBy(0, 40));
