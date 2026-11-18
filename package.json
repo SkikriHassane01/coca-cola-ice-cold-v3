@@ -1,0 +1,26 @@
+{
+  "name": "coca-cola-ice-cold-v3",
+  "version": "3.0.0",
+  "description": "Coca-Cola Ice-Cold V3 flagship interactive scroll-cinema landing page",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.1.0",
+    "@fontsource-variable/instrument-sans": "^5.1.0",
+    "@fontsource/instrument-serif": "^5.1.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.4"
+  },
+  "devDependencies": {
+    "happy-dom": "^17.4.4",
+    "playwright-core": "^1.65.1",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}

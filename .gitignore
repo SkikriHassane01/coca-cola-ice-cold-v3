@@ -1,3 +1,12 @@
 node_modules/
 .env
 .DS_Store
+dist/
+public/
+raw_assets/
+tmp-qa-shots/
+qa/shots/
+qa/round1-shots/
+*.log
+*.stream.jsonl
+.cc_subagent_*.json

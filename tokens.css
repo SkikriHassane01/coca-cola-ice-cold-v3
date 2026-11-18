@@ -1,0 +1,370 @@
+/* ==========================================================================
+   Coca-Cola(R) Ice-Cold V3 — Editorial Scroll-Cinema Design Tokens
+   Direction: Nocturnal Obsidian Studio + Crisp Ice-Glass + Coca-Cola Red
+   Typography: Self-hosted Bricolage Grotesque + Instrument Serif + Instrument Sans
+   Chromatic Guard: Strictly red, obsidian, ice-silver, glacial cyan, cherry,
+                    cool lavender-pearl, and chilled mint. ZERO orange/amber/gold.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. Core Color Primitives (Verified Zero Hue 8deg-75deg / S > 10%)
+     ------------------------------------------------------------------------ */
+  --cc-red-brand: #F40009;       /* Iconic Coca-Cola Red: rim light, editorial italic accents, rail filament, large UI */
+  --cc-red-aa: #C80007;          /* AA Small-Text Crimson fill (6.07:1 with #FFFFFF) */
+  --cc-red-hover: #B80006;       /* Pressed/hover crimson & red-on-white ink (6.91:1) */
+  --cc-red-aaa: #A30006;         /* AAA deep crimson button fill (8.20:1 with #FFFFFF) */
+  --cc-red-ink: #FF525A;         /* AA accessible bright red text/error on obsidian (6.19:1) */
+  --cc-red-ink-aaa: #FF858C;     /* AAA red editorial micro-accent on obsidian (8.41:1) */
+
+  --cc-obsidian-950: #0B0B0D;    /* Canonical Deep Obsidian ground (never pure #000000) */
+  --cc-obsidian-900: #111114;    /* Subtle atmospheric stage band shift */
+  --cc-obsidian-850: #16161B;    /* Recessed editorial panel / slide-over drawer ground */
+  --cc-obsidian-800: #1F1F26;    /* Interactive form control & hover ground */
+
+  --cc-white: #FFFFFF;           /* Crisp display white (19.66:1 on #0B0B0D) */
+  --cc-ice-silver: #E8ECEF;      /* Primary condensation & editorial body silver (16.55:1) */
+  --cc-slate-300: #B8C0CC;       /* Secondary prose & subtle descriptions (9.84:1) */
+  --cc-slate-400: #98A2B0;       /* Caption, eyebrow & legal metadata (7.14:1 on #0B0B0D) */
+
+  --cc-frost-cyan: #38BDF8;      /* Chilled serve cue, focus-visible ring (2px), frost highlight */
+  --cc-frost-ice: #E0F2FE;       /* Specular frost droplet highlight */
+  --cc-cherry-500: #D90452;      /* Cherry variant fill (5.14:1 with #FFFFFF) */
+  --cc-cherry-700: #9F033D;      /* Cherry AAA fill (8.22:1 with #FFFFFF) */
+  --cc-cherry-ink: #FF4D8D;      /* Cherry display accent on obsidian (6.27:1) */
+  --cc-vanilla-pearl: #F4F1FA;   /* Cool lavender-pearl Vanilla highlight (zero yellow cast) */
+  --cc-mint-chilled: #34D399;    /* Chilled In-Stock indicator (10.23:1 on #0B0B0D) */
+
+  /* ------------------------------------------------------------------------
+     2. Semantic Foreground / Background Pair Tokens
+     ------------------------------------------------------------------------ */
+  --color-bg-canvas: var(--cc-obsidian-950);
+  --color-bg-stage: var(--cc-obsidian-900);
+  --color-bg-drawer: var(--cc-obsidian-850);
+  --color-bg-control: var(--cc-obsidian-800);
+
+  --color-bg-brand-rim: var(--cc-red-brand);
+  --color-bg-brand-cta: var(--cc-red-aa);
+  --color-bg-brand-cta-hover: var(--cc-red-hover);
+  --color-bg-brand-cta-aaa: var(--cc-red-aaa);
+  --color-bg-light-cta: var(--cc-white);
+  --color-bg-light-cta-hover: var(--cc-ice-silver);
+
+  --color-fg-primary: var(--cc-white);
+  --color-fg-secondary: var(--cc-ice-silver);
+  --color-fg-muted: var(--cc-slate-300);
+  --color-fg-subtle: var(--cc-slate-400);
+  --color-fg-on-brand: var(--cc-white);
+  --color-fg-on-light: var(--cc-obsidian-950);
+  --color-fg-on-light-brand: var(--cc-red-hover);
+  --color-fg-brand-ink: var(--cc-red-ink);
+  --color-fg-brand-ink-aaa: var(--cc-red-ink-aaa);
+  --color-fg-frost: var(--cc-frost-cyan);
+  --color-fg-frost-ice: var(--cc-frost-ice);
+  --color-fg-on-frost: var(--cc-obsidian-950);
+
+  /* Flavor Morph Stage Tokens (applied to [data-flavor] theatre containers) */
+  --color-flavor-original: var(--cc-red-brand);
+  --color-flavor-zero: var(--cc-ice-silver);
+  --color-flavor-cherry: var(--cc-cherry-500);
+  --color-flavor-cherry-ink: var(--cc-cherry-ink);
+  --color-flavor-vanilla: var(--cc-vanilla-pearl);
+
+  --flavor-accent: var(--cc-red-brand);
+  --flavor-accent-ink: var(--cc-red-ink-aaa);
+  --flavor-glow: rgba(244, 0, 9, 0.24);
+
+  /* Semantic Status */
+  --color-status-chilled: var(--cc-mint-chilled);
+  --color-status-notice: var(--cc-frost-cyan);
+  --color-status-error: var(--cc-red-ink);
+  --color-status-error-bg: var(--cc-red-aa);
+
+  /* Editorial Hairlines & Focus Rings (No boxy SaaS card borders) */
+  --hairline-rule: 1px solid rgba(232, 236, 239, 0.14);
+  --hairline-rule-strong: 1px solid rgba(232, 236, 239, 0.30);
+  --hairline-red: 2px solid var(--cc-red-brand);
+  --hairline-frost: 1px solid rgba(56, 189, 248, 0.42);
+  --color-focus-ring: var(--cc-frost-cyan);
+  --color-focus-ring-glow: rgba(56, 189, 248, 0.36);
+
+  /* ------------------------------------------------------------------------
+     3. Bespoke Self-Hosted Editorial Typography (No Monospace / No CDN)
+     ------------------------------------------------------------------------ */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-numeric: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-cinema: clamp(2.75rem, 1.4rem + 5.2vw, 6.25rem);        /* 44px @390 -> 100px @1440 */
+  --text-hero: clamp(2.25rem, 1.35rem + 3.6vw, 4.75rem);          /* 36px @390 -> 76px @1440 */
+  --text-display: clamp(1.875rem, 1.25rem + 2.6vw, 3.5rem);       /* 30px @390 -> 56px @1440 */
+  --text-h2: clamp(1.625rem, 1.15rem + 2vw, 3rem);                /* 26px @390 -> 48px @1440 */
+  --text-h3: clamp(1.25rem, 1.05rem + 0.85vw, 1.75rem);           /* 20px @390 -> 28px @1440 */
+  --text-editorial-pull: clamp(1.375rem, 1.1rem + 1.2vw, 2.25rem);/* Serif numerals & pull lines */
+  --text-lead: clamp(0.9375rem, 0.88rem + 0.32vw, 1.1875rem);     /* 15.4px @390 -> 19px @1440 */
+  --text-body: clamp(0.9375rem, 0.9rem + 0.16vw, 1.0625rem);      /* 15px @390 -> 17px @1440 */
+  --text-body-sm: clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem);   /* 14px @390 -> 15px @1440 */
+  --text-caption: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);    /* 12px @390 -> 13px @1440 */
+  --text-eyebrow: clamp(0.6875rem, 0.66rem + 0.14vw, 0.8125rem);  /* 11px @390 -> 13px @1440 */
+  --text-stat-numeral: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);   /* Tabular editorial figures */
+
+  --leading-cinema: 0.95;
+  --leading-display: 1.03;
+  --leading-heading: 1.12;
+  --leading-snug: 1.32;
+  --leading-body: 1.58;
+
+  --tracking-cinema: -0.035em;
+  --tracking-display: -0.03em;
+  --tracking-heading: -0.02em;
+  --tracking-body: -0.005em;
+  --tracking-eyebrow: 0.16em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* ------------------------------------------------------------------------
+     4. 12-Column Editorial Grid, Safe Gutters & Stage Geometry
+     ------------------------------------------------------------------------ */
+  --grid-columns: 12;
+  --grid-columns-active: 4;
+  --grid-gutter: 1rem;
+  --grid-margin: 1.25rem;
+  --container-max: 85rem;        /* 1360px editorial stage */
+  --container-wide: 90rem;       /* 1440px full-bleed anchor */
+  --container-reading: 46rem;    /* ~65ch max line width */
+  --showcase-rail-safe-right: clamp(1.25rem, 4.5vw, 5.5rem); /* Guarantees zero rail overlap */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-section-y: clamp(4rem, 3rem + 4.8vw, 7.5rem);
+  --space-hero-top: clamp(4.5rem, 9vh, 6.5rem);
+  --space-hero-bottom: clamp(1.5rem, 4vh, 3.5rem);
+
+  /* Scroll Cinema Stage Dimensions */
+  --hero-scroll-height: 440vh;
+  --hero-scroll-height-mobile: auto;
+  --showcase-scroll-height: 180vh;
+  --header-height: 4rem;         /* 64px max sticky header */
+  --tap-target-min: 2.75rem;     /* 44px WCAG floor */
+  --tap-target-thumb: 3rem;      /* 48px mobile thumb-zone floor */
+  --cta-height-md: 3rem;         /* 48px */
+  --cta-height-lg: 3.375rem;     /* 54px */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 3px;
+
+  /* Chapter Rail & Custom Cursor */
+  --rail-width: 2px;
+  --rail-dot-size: 8px;
+  --cursor-size: 16px;
+  --cursor-halo-size: 60px;
+
+  /* Radii (Architectural sharp media edges; pill reserved for main CTAs) */
+  --radius-editorial: 2px;
+  --radius-control: 6px;
+  --radius-pill: 9999px;
+
+  /* Z-index Elevation Stack */
+  --z-env: 1;
+  --z-stage: 5;
+  --z-scrim: 15;
+  --z-caption: 25;
+  --z-surface: 30;
+  --z-sticky-bar: 40;
+  --z-rail: 45;
+  --z-header: 50;
+  --z-drawer: 70;
+  --z-cursor: 80;
+  --z-skip-link: 100;
+
+  /* ------------------------------------------------------------------------
+     5. Four-Layer Video Legibility, Atmospheric Scrims & Frosted Veil
+     ------------------------------------------------------------------------ */
+  --hero-text-shadow:
+    0 1px 2px rgba(11, 11, 13, 0.94),
+    0 0 16px rgba(11, 11, 13, 0.76),
+    0 0 40px rgba(11, 11, 13, 0.62);
+
+  --scrim-hero-left: linear-gradient(
+    90deg,
+    rgba(11, 11, 13, 0.96) 0%,
+    rgba(11, 11, 13, 0.86) 36%,
+    rgba(11, 11, 13, 0.56) 54%,
+    rgba(11, 11, 13, 0.14) 76%,
+    rgba(11, 11, 13, 0) 100%
+  );
+  --scrim-hero-bottom: linear-gradient(
+    180deg,
+    rgba(11, 11, 13, 0.24) 0%,
+    rgba(11, 11, 13, 0.14) 36%,
+    rgba(11, 11, 13, 0.84) 74%,
+    rgba(11, 11, 13, 0.98) 100%
+  );
+  --scrim-showcase-left: linear-gradient(
+    90deg,
+    rgba(11, 11, 13, 0.98) 0%,
+    rgba(11, 11, 13, 0.92) 34%,
+    rgba(11, 11, 13, 0.42) 58%,
+    rgba(11, 11, 13, 0.08) 84%,
+    rgba(11, 11, 13, 0.45) 100%
+  );
+  --scrim-showcase-bottom: linear-gradient(
+    180deg,
+    rgba(11, 11, 13, 0.65) 0%,
+    rgba(11, 11, 13, 0) 18%,
+    rgba(11, 11, 13, 0) 76%,
+    rgba(11, 11, 13, 0.92) 100%
+  );
+
+  --wipe-frost-blur: blur(20px) saturate(110%);
+  --header-blur: blur(18px) saturate(140%);
+  --drawer-bg: rgba(22, 22, 27, 0.97);
+  --sticky-bar-bg: rgba(11, 11, 13, 0.94);
+
+  /* Atmospheric Studio Radial Glows (Strict zero-orange spectrum) */
+  --grad-red-atmosphere: radial-gradient(
+    ellipse 72% 58% at 72% 44%,
+    rgba(244, 0, 9, 0.20) 0%,
+    rgba(56, 189, 248, 0.07) 44%,
+    rgba(11, 11, 13, 0) 76%
+  );
+  --grad-zero-atmosphere: radial-gradient(
+    ellipse 68% 58% at 72% 46%,
+    rgba(232, 236, 239, 0.16) 0%,
+    rgba(56, 189, 248, 0.09) 42%,
+    rgba(11, 11, 13, 0) 76%
+  );
+  --grad-cherry-atmosphere: radial-gradient(
+    ellipse 68% 58% at 72% 46%,
+    rgba(217, 4, 82, 0.24) 0%,
+    rgba(56, 189, 248, 0.06) 44%,
+    rgba(11, 11, 13, 0) 76%
+  );
+  --grad-vanilla-atmosphere: radial-gradient(
+    ellipse 68% 58% at 72% 46%,
+    rgba(244, 241, 250, 0.15) 0%,
+    rgba(56, 189, 248, 0.08) 44%,
+    rgba(11, 11, 13, 0) 76%
+  );
+
+  --shadow-halo-white:
+    0 0 0 1px rgba(255, 255, 255, 0.16),
+    0 0 28px rgba(232, 236, 239, 0.22),
+    0 14px 36px rgba(0, 0, 0, 0.60);
+  --shadow-red-rim:
+    0 0 36px rgba(244, 0, 9, 0.30);
+
+  /* ------------------------------------------------------------------------
+     6. GPU-Composited Motion Curves (transform / opacity / clip-path only)
+     ------------------------------------------------------------------------ */
+  --ease-fizz-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-condensation-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-pour-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-cinema-scrub: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-crisp-ui: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --duration-instant: 0.01ms;
+  --duration-snap: 160ms;
+  --duration-base: 280ms;
+  --duration-reveal: 580ms;
+  --duration-morph: 460ms;
+  --duration-fizz-rise: 2600ms;
+
+  --stagger-step: 60ms;
+  --motion-reveal-y: 18px;
+  --motion-press-scale: 0.98;
+  --motion-fizz-play: running;
+  --scroll-behavior: smooth;
+}
+
+/* Flavor Theatre Atmospheric Scopes */
+[data-flavor="original"] {
+  --flavor-accent: var(--cc-red-brand);
+  --flavor-accent-ink: var(--cc-red-ink-aaa);
+  --flavor-glow: rgba(244, 0, 9, 0.24);
+  --flavor-atmosphere: var(--grad-red-atmosphere);
+}
+[data-flavor="zero-sugar"] {
+  --flavor-accent: var(--cc-ice-silver);
+  --flavor-accent-ink: var(--cc-ice-silver);
+  --flavor-glow: rgba(232, 236, 239, 0.18);
+  --flavor-atmosphere: var(--grad-zero-atmosphere);
+}
+[data-flavor="cherry"] {
+  --flavor-accent: var(--cc-cherry-500);
+  --flavor-accent-ink: var(--cc-cherry-ink);
+  --flavor-glow: rgba(217, 4, 82, 0.24);
+  --flavor-atmosphere: var(--grad-cherry-atmosphere);
+}
+[data-flavor="vanilla"] {
+  --flavor-accent: var(--cc-vanilla-pearl);
+  --flavor-accent-ink: var(--cc-vanilla-pearl);
+  --flavor-glow: rgba(244, 241, 250, 0.18);
+  --flavor-atmosphere: var(--grad-vanilla-atmosphere);
+}
+
+/* --------------------------------------------------------------------------
+   7. Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (min-width: 48rem) {
+  :root {
+    --grid-columns-active: 12;
+    --grid-gutter: 1.5rem;
+    --grid-margin: 2rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --grid-gutter: 2rem;
+    --grid-margin: clamp(2rem, 4.5vw, 4.5rem);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   8. Complete Reduced-Motion Overrides (WCAG 2.1 AA / 2.3.3)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --hero-scroll-height: auto;
+    --showcase-scroll-height: auto;
+    --duration-snap: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-reveal: 0.01ms;
+    --duration-morph: 0.01ms;
+    --duration-fizz-rise: 0.01ms;
+    --stagger-step: 0ms;
+    --motion-reveal-y: 0px;
+    --motion-press-scale: 1;
+    --motion-fizz-play: paused;
+    --scroll-behavior: auto;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}

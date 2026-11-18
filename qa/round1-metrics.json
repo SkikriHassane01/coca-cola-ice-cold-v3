@@ -1,0 +1,352 @@
+{
+ "1440x900": {
+  "maxY": 9743,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-ready"
+   },
+   "25": {
+    "scrollY": 2436,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 6.3,
+    "heroState": "hero-section scrub-ready"
+   },
+   "50": {
+    "scrollY": 4872,
+    "overflowX": false,
+    "railHits": [
+     "showcase-plate-img ",
+     "showcase-plate-img ",
+     "showcase-plate-img ",
+     "showcase-plate-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   },
+   "75": {
+    "scrollY": 7307,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   },
+   "100": {
+    "scrollY": 9743,
+    "overflowX": false,
+    "railHits": [
+     "footer-col-heading Nutrition & Support"
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   }
+  },
+  "h1": [
+   216,
+   449,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "1366x768": {
+  "maxY": 8852,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-ready"
+   },
+   "25": {
+    "scrollY": 2213,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 6.7,
+    "heroState": "hero-section scrub-ready"
+   },
+   "50": {
+    "scrollY": 4426,
+    "overflowX": false,
+    "railHits": [
+     "showcase-plate-img ",
+     "showcase-plate-img ",
+     "showcase-plate-img ",
+     "showcase-plate-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.9,
+    "heroState": "hero-section scrub-ready"
+   },
+   "75": {
+    "scrollY": 6639,
+    "overflowX": false,
+    "railHits": [
+     "moment-media-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.9,
+    "heroState": "hero-section scrub-ready"
+   },
+   "100": {
+    "scrollY": 8852,
+    "overflowX": false,
+    "railHits": [
+     "footer-col-heading Nutrition & Support"
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.9,
+    "heroState": "hero-section scrub-ready"
+   }
+  },
+  "h1": [
+   193,
+   417,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "1280x720": {
+  "maxY": 7244,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-ready"
+   },
+   "25": {
+    "scrollY": 1811,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 5.84,
+    "heroState": "hero-section scrub-ready"
+   },
+   "50": {
+    "scrollY": 3622,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   },
+   "75": {
+    "scrollY": 5433,
+    "overflowX": false,
+    "railHits": [
+     "moment-media-img ",
+     "moment-title Cinema & Glass Ritual",
+     "moment-story Nothing matches the snap "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   },
+   "100": {
+    "scrollY": 7244,
+    "overflowX": false,
+    "railHits": [
+     "H3 Accessibility Statement"
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   }
+  },
+  "h1": [
+   -4613,
+   -4468,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "390x844": {
+  "maxY": 7408,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "25": {
+    "scrollY": 1852,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "50": {
+    "scrollY": 3704,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "75": {
+    "scrollY": 5556,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [
+     "Reserve Chilled Pack@864"
+    ],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "100": {
+    "scrollY": 7408,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   }
+  },
+  "h1": [
+   -6953,
+   -6876,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "reduced-1440x900": {
+  "maxY": 5063,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "25": {
+    "scrollY": 1266,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "50": {
+    "scrollY": 2532,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "75": {
+    "scrollY": 3797,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "100": {
+    "scrollY": 5063,
+    "overflowX": false,
+    "railHits": [
+     "footer-col-heading Nutrition & Support"
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   }
+  },
+  "h1": [
+   439,
+   671,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ }
+}

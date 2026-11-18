@@ -1,0 +1,367 @@
+{
+  "schemaVersion": "3.0.0",
+  "projectName": "coke-landing-v3",
+  "autonomousBudget": {
+    "maxNewVideos": 5,
+    "plannedNewVideos": 5,
+    "plannedNewPlates": 1,
+    "reusedCleanV2Assets": 10,
+    "humanApprovalRequired": false,
+    "notes": "Authorized up to 5 Google Flow videos + Nano Banana 2 plates autonomously. Reuses 10 visually verified spotless V2 assets (including hero_scrub_raw.mp4) and spends 5 video slots on Craft Pour + all 4 Flavor Cinema loops after regenerating defective plate_pack_original."
+  },
+  "outputDirectories": {
+    "raw": "raw_assets",
+    "public": "public/assets",
+    "v2CleanSourceRaw": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets"
+  },
+  "chromaticGuard": {
+    "palette": ["#F40009", "#0B0B0D", "#E8ECEF", "#FFFFFF", "#38BDF8", "#D90452", "#F4F1FA", "#34D399"],
+    "bannedHues": "Hue 8deg-75deg with S > 10% (no orange, amber, gold, sunset, or warm yellow cast)",
+    "requiredPromptGuard": "strictly cool crimson, obsidian, silver, and glacial cyan lighting; no orange, no warm amber tones, no gold, no warm yellow highlights, no studio lightbox bars, no overlay text, no subtitles, no third-party logos"
+  },
+  "flowSettingsGate": {
+    "confirmBeforeGenerating": "Never",
+    "videoModel": "Veo 3.1 - Fast",
+    "imageModel": "Nano Banana 2",
+    "verifyPanelAfterReload": true
+  },
+  "selfInspectionGate": {
+    "requiredArtifacts": ["raw_assets/contact.jpg", "raw_assets/_inspect/"],
+    "checks": [
+      "Verify minLongEdge >= 1280px on every generated plate and video",
+      "Inspect contact.jpg + start/mid/end frames of all 5 new videos before Step 3 handoff",
+      "Verify zero white studio lightbars, zero black side-void rectangles, zero garbled Coca-Cola script, zero orange/amber tint",
+      "Verify hero_scrub.mp4 keyframe gap <= 8 via encode-scrub.mjs; encode secondary loop videos to 720p H.264 MP4 (<= 2.2 MB each, -an, movflags +faststart)",
+      "Do NOT emit public/assets/frames/ or public/assets/frames-m/ (mobile uses static hero-end-640w.webp)"
+    ]
+  },
+  "masterGuidance": "Commercial beverage studio cinematography on continuous wet dark basalt obsidian slate. Vivid Coca-Cola crimson rim light, crisp metallic ice-silver specular highlights, and cool glacial cyan backlight refracting through crystal ice cubes. Pure cool/crimson/obsidian spectrum strictly with no orange, no warm amber tones, no gold, and no warm yellow highlights. Never generate floating overlay text, white vertical studio lightbox bars, black edge voids, or unapproved brand marks; keep left 42% in soft continuous dark wet basalt shadow for editorial copy legibility.",
+  "executionOrder": [
+    "Step A: Copy 10 visually verified clean V2 raw assets into raw_assets/ (hero_start_true.png, hero_end_true.png, hero_scrub_raw.mp4, plate_craft_pour.png, plate_pack_zero_sugar.png, plate_pack_cherry.png, plate_pack_vanilla.png, plate_moment_host.png, plate_moment_reset.png, plate_moment_cinema.png). Do NOT copy defective V2 plate_pack_original.png.",
+    "Step B: Generate clean plate_pack_original_v3 via flow_generate_media ([Nano Banana 2], 16:9, 1080p) using raw_assets/hero_end_true.png as reference ingredient (NEVER V1 pack-original-1600w.webp!). Visually inspect output before proceeding.",
+    "Step C: Generate Video #1 (craft_pour_video) and Video #2 (flavor_original_video) via flow_generate_media ([Veo 3.1 - Fast], 16:9, conditioned with startImage).",
+    "Step D: Generate Videos #3-#5 (flavor_zero_sugar_video, flavor_cherry_video, flavor_vanilla_video) via flow_generate_media or flow_generate_batch ([Veo 3.1 - Fast] or [Omni 1.1 Flash], 16:9, conditioned with startImage).",
+    "Step E: Extract start/mid/end inspection frames + assemble raw_assets/contact.jpg; visually verify every asset. Regenerate any clip/plate with glitches.",
+    "Step F: Encode public/assets/hero-scrub.mp4 (keyframe gap <= 8) + 5 compressed loop videos (<= 2.2 MB each, 720p, no audio, faststart) + responsive WebP/AVIF plates (<= 180 KB hero, <= 90 KB cards) and write public/assets/manifest.json."
+  ],
+  "assets": [
+    {
+      "id": "hero_start_frame",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-01-hero-approach",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": null,
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/hero_start_true.png",
+      "file": "raw_assets/hero_start_frame.png",
+      "publicOutputs": [
+        "public/assets/hero-poster.webp",
+        "public/assets/hero-poster.avif",
+        "public/assets/hero-poster-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 hero_start_true.png",
+      "changes": "Verified clean frosted basalt canopy with bottle and can emerging lower-right; calm dark left column for immediate H1 paint."
+    },
+    {
+      "id": "hero_end_frame",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-03-hero-settle",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_start_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/hero_end_true.png",
+      "file": "raw_assets/hero_end_frame.png",
+      "publicOutputs": [
+        "public/assets/hero-end.webp",
+        "public/assets/hero-end.avif",
+        "public/assets/hero-end-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 hero_end_true.png",
+      "changes": "Verified clean Contour Glass + red can on wet obsidian rock with >96px top headroom and calm left 48% basalt shadow; also serves as mobile/reduced-motion static hero."
+    },
+    {
+      "id": "hero_scrub_video",
+      "v2AuditStatus": "reuse",
+      "kind": "video",
+      "sceneId": "scene-01-hero-approach,scene-02-hero-boundary,scene-03-hero-settle",
+      "model": "Veo 3.1 - Fast (V2 verified clean)",
+      "parent": "hero_start_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/hero_scrub_raw.mp4",
+      "file": "raw_assets/hero_scrub_raw.mp4",
+      "publicOutputs": [
+        "public/assets/hero-scrub.mp4"
+      ],
+      "encodeSpec": "node scripts/encode-scrub.mjs raw_assets/hero_scrub_raw.mp4 public/assets/hero-scrub.mp4 (keyframe gap <= 8, 1280x720, yuv420p, no audio, <= 5.8 MB; deferred fetch after poster decode)",
+      "prompt": "Reused from verified spotless V2 hero_scrub_raw.mp4 (f0_start..f4_end inspected clean)",
+      "changes": "Reuse spotless V2 scroll scrub video and drop unused 37 MB frames/ and 96 eager frames-m/ mobile payload."
+    },
+    {
+      "id": "plate_craft_pour",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-04-condensation-wipe",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_craft_pour.png",
+      "file": "raw_assets/plate_craft_pour.png",
+      "publicOutputs": [
+        "public/assets/plate-craft-pour.webp",
+        "public/assets/plate-craft-pour.avif",
+        "public/assets/plate-craft-pour-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_craft_pour.png",
+      "changes": "Clean fluted glass splash poster and startImage anchor for new craft_pour_video."
+    },
+    {
+      "id": "craft_pour_video",
+      "v2AuditStatus": "new",
+      "flowBudgetSlot": 1,
+      "kind": "video",
+      "sceneId": "scene-04-condensation-wipe",
+      "modelTag": "[Veo 3.1 - Fast]",
+      "model": "Veo 3.1 - Fast",
+      "aspectRatio": "16:9",
+      "resolution": "720p",
+      "minLongEdge": 1280,
+      "durationSec": 6,
+      "parent": "plate_craft_pour",
+      "startImage": "raw_assets/plate_craft_pour.png",
+      "refs": [
+        "raw_assets/plate_craft_pour.png"
+      ],
+      "file": "raw_assets/craft_pour_raw.mp4",
+      "publicOutputs": [
+        "public/assets/craft-pour.mp4"
+      ],
+      "encodeSpec": "1280x720 H.264 MP4 crf 26, -an, movflags +faststart, <= 2.2 MB, loaded via IntersectionObserver",
+      "prompt": "[Veo 3.1 - Fast] One continuous slow-motion macro studio shot starting cleanly from the attached fluted crystal tumbler frame, zero cuts. Ice-cold dark carbonated cola pours smoothly down into the faceted clear ice cubes inside the crystal glass while crisp effervescent micro-bubbles erupt upward and fine cold condensation mist glides across the wet dark obsidian rock base. Backlit by vivid Coca-Cola crimson red rim light on the glass contour and cool glacial ice-cyan highlights refracting through the ice cubes. Strictly cool crimson, obsidian, silver, and cyan lighting, no orange, no warm amber tones, no gold, no warm caramel-yellow glow, no text, no logos, no lettering.",
+      "changes": "NEW Flow Video #1/5: brings the #craft-wipe glass pour alive behind the interactive frost canvas."
+    },
+    {
+      "id": "plate_pack_original_v3",
+      "v2AuditStatus": "regenerate",
+      "kind": "image",
+      "sceneId": "scene-05-flavor-gallery",
+      "modelTag": "[Nano Banana 2]",
+      "model": "Nano Banana 2",
+      "aspectRatio": "16:9",
+      "resolution": "1080p",
+      "minLongEdge": 1280,
+      "parent": "hero_end_frame",
+      "refs": [
+        "raw_assets/hero_end_frame.png"
+      ],
+      "file": "raw_assets/plate_pack_original_v3.png",
+      "publicOutputs": [
+        "public/assets/plate-pack-original.webp",
+        "public/assets/plate-pack-original.avif",
+        "public/assets/plate-pack-original-640w.webp"
+      ],
+      "prompt": "[Nano Banana 2] Studio commercial product photograph matching the exact Coca-Cola packaging, crisp white Spencerian script logo, crimson aluminum 12 fl oz can, and 8 fl oz contour glass bottle from the attached hero reference image: both frost-beaded containers stand side by side nestled in crushed clear crystal ice on continuous wet dark obsidian basalt slate spanning edge to edge across the entire wide 16:9 frame. Position the bottle and red can cleanly in the right fifty-eight percent of the composition while the left forty-two percent flows naturally as dark wet slate texture receding into soft shadow with subtle drifting cold vapor, with zero black box cutouts and zero studio light frames or vertical white light bars anywhere in the background. Lighting: vivid Coca-Cola crimson rim reflection along the red aluminum and glass shoulder, crisp silver condensation droplets, and cool glacial ice-cyan refraction in the crushed ice. Photorealistic 85mm studio photography, strictly no orange, no warm amber tones, no gold, no warm yellow cast, no white vertical pillars, no overlay text.",
+      "changes": "REGENERATED defective V2 plate_pack_original (eliminates V2's twin vertical white studio bars & black left void by referencing spotless hero_end_true.png)."
+    },
+    {
+      "id": "flavor_original_video",
+      "v2AuditStatus": "new",
+      "flowBudgetSlot": 2,
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "modelTag": "[Veo 3.1 - Fast]",
+      "model": "Veo 3.1 - Fast",
+      "aspectRatio": "16:9",
+      "resolution": "720p",
+      "minLongEdge": 1280,
+      "durationSec": 6,
+      "parent": "plate_pack_original_v3",
+      "startImage": "raw_assets/plate_pack_original_v3.png",
+      "refs": [
+        "raw_assets/plate_pack_original_v3.png",
+        "raw_assets/hero_end_frame.png"
+      ],
+      "file": "raw_assets/flavor_original_raw.mp4",
+      "publicOutputs": [
+        "public/assets/flavor-original.mp4"
+      ],
+      "encodeSpec": "1280x720 H.264 MP4 crf 26, -an, movflags +faststart, <= 2.2 MB, lazy loaded when Original Taste active",
+      "prompt": "[Veo 3.1 - Fast] One continuous locked subtle cinema push-in starting cleanly from the attached Original Taste bottle and red can frame, zero cuts. Cold nitrogen vapor glides slowly around the crushed clear ice cubes on the wet dark obsidian slate while microscopic condensation beads shimmer subtly along the glass neck and red aluminum shoulder under vivid Coca-Cola crimson rim light and glacial ice-cyan ice catchlights. Left side stays calm dark obsidian slate shadow for editorial text legibility. Keep logos and red packaging exact and undistorted. No orange, no warm amber tones, no gold, no overlay text, no white lightbars.",
+      "changes": "NEW Flow Video #2/5: living studio cinema portrait for Original Taste in #showcase."
+    },
+    {
+      "id": "plate_pack_zero_sugar",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-05-flavor-gallery",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_pack_zero_sugar.png",
+      "file": "raw_assets/plate_pack_zero_sugar.png",
+      "publicOutputs": [
+        "public/assets/plate-pack-zero-sugar.webp",
+        "public/assets/plate-pack-zero-sugar.avif",
+        "public/assets/plate-pack-zero-sugar-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_pack_zero_sugar.png",
+      "changes": "Verified clean matte black/red 12 fl oz + 7.5 fl oz cans in ice; serves as poster + startImage for flavor_zero_sugar_video."
+    },
+    {
+      "id": "flavor_zero_sugar_video",
+      "v2AuditStatus": "new",
+      "flowBudgetSlot": 3,
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "modelTag": "[Veo 3.1 - Fast]",
+      "model": "Veo 3.1 - Fast",
+      "aspectRatio": "16:9",
+      "resolution": "720p",
+      "minLongEdge": 1280,
+      "durationSec": 6,
+      "parent": "plate_pack_zero_sugar",
+      "startImage": "raw_assets/plate_pack_zero_sugar.png",
+      "refs": [
+        "raw_assets/plate_pack_zero_sugar.png"
+      ],
+      "file": "raw_assets/flavor_zero_sugar_raw.mp4",
+      "publicOutputs": [
+        "public/assets/flavor-zero-sugar.mp4"
+      ],
+      "encodeSpec": "1280x720 H.264 MP4 crf 26, -an, movflags +faststart, <= 2.2 MB, lazy loaded when Zero Sugar active",
+      "prompt": "[Veo 3.1 - Fast] One continuous slow studio cinema motion starting cleanly from the attached Zero Sugar duo cans frame, zero cuts. Crisp cold mist curls gently across the wet obsidian slate and crystal ice cubes at the base of the matte black and red 12 fl oz and 7.5 fl oz cans while cool brushed ice-silver and glacial cyan rim highlights glide subtly along the metallic shoulders. Keep Coca-Cola Zero Sugar typography exact and legible; left side remains calm dark slate shadow. No orange, no warm amber tones, no gold, no overlay text.",
+      "changes": "NEW Flow Video #3/5: living studio cinema portrait for Zero Sugar in #showcase."
+    },
+    {
+      "id": "plate_pack_cherry",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-05-flavor-gallery",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_pack_cherry.png",
+      "file": "raw_assets/plate_pack_cherry.png",
+      "publicOutputs": [
+        "public/assets/plate-pack-cherry.webp",
+        "public/assets/plate-pack-cherry.avif",
+        "public/assets/plate-pack-cherry-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_pack_cherry.png",
+      "changes": "Verified clean Cherry can + frosted dark cherries in ice; serves as poster + startImage for flavor_cherry_video."
+    },
+    {
+      "id": "flavor_cherry_video",
+      "v2AuditStatus": "new",
+      "flowBudgetSlot": 4,
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "modelTag": "[Omni 1.1 Flash]",
+      "model": "Omni 1.1 Flash",
+      "aspectRatio": "16:9",
+      "resolution": "720p",
+      "minLongEdge": 1280,
+      "durationSec": 6,
+      "parent": "plate_pack_cherry",
+      "startImage": "raw_assets/plate_pack_cherry.png",
+      "refs": [
+        "raw_assets/plate_pack_cherry.png"
+      ],
+      "file": "raw_assets/flavor_cherry_raw.mp4",
+      "publicOutputs": [
+        "public/assets/flavor-cherry.mp4"
+      ],
+      "encodeSpec": "1280x720 H.264 MP4 crf 26, -an, movflags +faststart, <= 2.2 MB, lazy loaded when Cherry active",
+      "prompt": "[Omni 1.1 Flash] One continuous subtle studio cinema frame starting cleanly from the attached Cherry can and frosted cherries frame, zero cuts. Wisps of chilled vapor drift softly around the ice cubes and two frost-dusted dark cherries while deep cherry-magenta crimson rim light and ice-cyan crystal reflections breathe gently across the wet obsidian slate. Keep Coca-Cola Cherry lettering exact and sharp; left side stays dark quiet shadow. No orange, no warm amber tones, no gold, no overlay text.",
+      "changes": "NEW Flow Video #4/5: living studio cinema portrait for Cherry in #showcase."
+    },
+    {
+      "id": "plate_pack_vanilla",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-05-flavor-gallery",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_pack_vanilla.png",
+      "file": "raw_assets/plate_pack_vanilla.png",
+      "publicOutputs": [
+        "public/assets/plate-pack-vanilla.webp",
+        "public/assets/plate-pack-vanilla.avif",
+        "public/assets/plate-pack-vanilla-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_pack_vanilla.png",
+      "changes": "Verified clean cool pearl-silver Vanilla can on ice with zero warm yellow cast; serves as poster + startImage for flavor_vanilla_video."
+    },
+    {
+      "id": "flavor_vanilla_video",
+      "v2AuditStatus": "new",
+      "flowBudgetSlot": 5,
+      "kind": "video",
+      "sceneId": "scene-05-flavor-gallery",
+      "modelTag": "[Omni 1.1 Flash]",
+      "model": "Omni 1.1 Flash",
+      "aspectRatio": "16:9",
+      "resolution": "720p",
+      "minLongEdge": 1280,
+      "durationSec": 6,
+      "parent": "plate_pack_vanilla",
+      "startImage": "raw_assets/plate_pack_vanilla.png",
+      "refs": [
+        "raw_assets/plate_pack_vanilla.png"
+      ],
+      "file": "raw_assets/flavor_vanilla_raw.mp4",
+      "publicOutputs": [
+        "public/assets/flavor-vanilla.mp4"
+      ],
+      "encodeSpec": "1280x720 H.264 MP4 crf 26, -an, movflags +faststart, <= 2.2 MB, lazy loaded when Vanilla active",
+      "prompt": "[Omni 1.1 Flash] One continuous subtle studio cinema motion starting cleanly from the attached Coca-Cola Vanilla can frame, zero cuts. Cool silver-pearl cold mist drifts slowly across the crystal ice cubes and wet obsidian slate while crisp ice-cyan and Coca-Cola red rim reflections shimmer gently on the condensation droplets. Keep cool neutral lavender-pearl palette strictly with zero yellow cast, no orange, no warm amber tones, no gold, no caramel tint, no overlay text.",
+      "changes": "NEW Flow Video #5/5: living studio cinema portrait for Vanilla in #showcase."
+    },
+    {
+      "id": "plate_moment_host",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-06-moments-parallax",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_moment_host.png",
+      "file": "raw_assets/plate_moment_host.png",
+      "publicOutputs": [
+        "public/assets/plate-moment-host.webp",
+        "public/assets/plate-moment-host.avif",
+        "public/assets/plate-moment-host-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_moment_host.png",
+      "changes": "Verified clean nocturnal host ice bucket with Original & Zero Sugar cans and frosted glasses."
+    },
+    {
+      "id": "plate_moment_reset",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-06-moments-parallax",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_moment_reset.png",
+      "file": "raw_assets/plate_moment_reset.png",
+      "publicOutputs": [
+        "public/assets/plate-moment-reset.webp",
+        "public/assets/plate-moment-reset.avif",
+        "public/assets/plate-moment-reset-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_moment_reset.png",
+      "changes": "Verified clean 7.5 fl oz Original Taste mini can on dark anodized desk with frosted coaster."
+    },
+    {
+      "id": "plate_moment_cinema",
+      "v2AuditStatus": "reuse",
+      "kind": "image",
+      "sceneId": "scene-06-moments-parallax",
+      "model": "Nano Banana 2 (V2 verified clean)",
+      "parent": "hero_end_frame",
+      "sourceV2File": "/mnt/g/projects/systems/paperclip/instances/default/workspaces/acd7fc17-c6f3-4881-8ac0-609fd3e9bae9/TEC-252/site-v2/raw_assets/plate_moment_cinema.png",
+      "file": "raw_assets/plate_moment_cinema.png",
+      "publicOutputs": [
+        "public/assets/plate-moment-cinema.webp",
+        "public/assets/plate-moment-cinema.avif",
+        "public/assets/plate-moment-cinema-640w.webp"
+      ],
+      "prompt": "Reused from verified spotless V2 plate_moment_cinema.png",
+      "changes": "Verified clean pair of frosted 8 fl oz Contour Glass bottles and crystal tumblers in cinema projector beam."
+    }
+  ]
+}

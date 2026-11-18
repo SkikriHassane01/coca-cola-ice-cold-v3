@@ -1,0 +1,328 @@
+{
+ "1440x900": {
+  "maxY": 9514,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-ready"
+   },
+   "25": {
+    "scrollY": 2379,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 6.14,
+    "heroState": "hero-section scrub-ready"
+   },
+   "50": {
+    "scrollY": 4757,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.92,
+    "heroState": "hero-section scrub-ready"
+   },
+   "75": {
+    "scrollY": 7136,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.92,
+    "heroState": "hero-section scrub-ready"
+   },
+   "100": {
+    "scrollY": 9514,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.92,
+    "heroState": "hero-section scrub-ready"
+   }
+  },
+  "h1": [
+   216,
+   449,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "1366x768": {
+  "maxY": 8708,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-ready"
+   },
+   "25": {
+    "scrollY": 2177,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 6.6,
+    "heroState": "hero-section scrub-ready"
+   },
+   "50": {
+    "scrollY": 4354,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.92,
+    "heroState": "hero-section scrub-ready"
+   },
+   "75": {
+    "scrollY": 6531,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.92,
+    "heroState": "hero-section scrub-ready"
+   },
+   "100": {
+    "scrollY": 8708,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.92,
+    "heroState": "hero-section scrub-ready"
+   }
+  },
+  "h1": [
+   193,
+   417,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "1280x720": {
+  "maxY": 7122,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-ready"
+   },
+   "25": {
+    "scrollY": 1781,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 5.74,
+    "heroState": "hero-section scrub-ready"
+   },
+   "50": {
+    "scrollY": 3561,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   },
+   "75": {
+    "scrollY": 5342,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   },
+   "100": {
+    "scrollY": 7122,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 7.91,
+    "heroState": "hero-section scrub-ready"
+   }
+  },
+  "h1": [
+   -4491,
+   -4346,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "390x844": {
+  "maxY": 7345,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "25": {
+    "scrollY": 1836,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "50": {
+    "scrollY": 3673,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "75": {
+    "scrollY": 5509,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [
+     "Reserve Chilled Pack@848"
+    ],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "100": {
+    "scrollY": 7345,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   }
+  },
+  "h1": [
+   -6890,
+   -6813,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ },
+ "reduced-1440x900": {
+  "maxY": 4834,
+  "steps": {
+   "0": {
+    "scrollY": 0,
+    "overflowX": false,
+    "railHits": [
+     "hero-poster-img "
+    ],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "25": {
+    "scrollY": 1209,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "50": {
+    "scrollY": 2417,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "75": {
+    "scrollY": 3626,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   },
+   "100": {
+    "scrollY": 4834,
+    "overflowX": false,
+    "railHits": [],
+    "btnClippedX": [],
+    "btnCutAtBottom": [],
+    "brokenImgs": [],
+    "videoT": 0,
+    "heroState": "hero-section scrub-static"
+   }
+  },
+  "h1": [
+   439,
+   671,
+   1
+  ],
+  "errs": [],
+  "failed": []
+ }
+}
