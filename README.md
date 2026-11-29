@@ -1,33 +1,39 @@
 # Coca-Cola Ice-Cold V3
 
-Interactive scroll-cinema landing page built with GSAP ScrollTrigger, Lenis smooth scrolling, and a two-tier scroll-scrubbing video engine.
+An interactive scroll-cinema marketing experience for Coca-Cola Ice-Cold, built with **GSAP ScrollTrigger**, **Lenis**, and a two-tier adaptive video-scrubbing engine.
 
-[![Coca-Cola Ice-Cold V3 Preview](docs/preview.gif)](https://skikrihassane01.github.io/coca-cola-ice-cold-v3/)
+**[Live Demo](https://skikrihassane01.github.io/coca-cola-ice-cold-v3/)** · **[Strategy & Offer](docs/strategy-and-offer.md)**
 
-- **Live Demo:** https://skikrihassane01.github.io/coca-cola-ice-cold-v3/
-- **Strategy & Offer:** [docs/strategy-and-offer.md](docs/strategy-and-offer.md)
+![Coca-Cola Ice-Cold V3 Preview](docs/preview.gif)
 
 ## Highlights
 
-- **Scroll-Scrubbed Hero Cinema:** Two-tier adaptive video (`hero-scrub-lite.mp4` 640×360 for instant scrub, upgrading in the background to `hero-scrub.mp4` 1280×720; 2G/Save-Data fall back to the AVIF poster with an inline LQIP).
-- **Interactive Craft & Frost Layer:** Drag-to-clear condensation reveal, flavor & pack explorer, and chapter-rail scroll navigation.
-- **Performance Benchmarked:** Tuned for fast first paint and Smooth 4G/3G scrub readiness (`node scripts/perf-bench.mjs --dir dist --profile slow4g`).
+- **Scroll-Scrubbed Hero Cinema** — Smooth frame-accurate video scrubbing synchronized with Lenis smooth scroll and GSAP timelines.
+- **Two-Tier Adaptive Media** — Instant blurred LQIP + AVIF poster on first paint, `hero-scrub-lite.mp4` (~0.6 MB) for fast scrub-ready playback, and background upgrade to full `hero-scrub.mp4` (~2.2 MB) on fast connections.
+- **Chapter Rail & Responsive Layout** — Synchronized chapter navigation across desktop, tablet, and mobile viewports.
 
-## Stack
+## Tech Stack
 
-- Vite
-- GSAP + ScrollTrigger
-- Lenis
-- Vitest + Playwright
+- **Core:** Vite, Vanilla JS (ES Modules), CSS Design Tokens
+- **Motion:** GSAP (`ScrollTrigger`), Lenis
+- **Quality & Performance:** Vitest, Playwright, custom network-throttled perf bench
 
-## Local Development
+## Run Locally
 
 ```bash
 npm install
 npm run dev
 ```
 
+Build and preview production output:
+
 ```bash
 npm run build
 npm run preview
+```
+
+Run tests:
+
+```bash
+npm test
 ```
