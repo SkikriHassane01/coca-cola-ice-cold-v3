@@ -1,0 +1,18 @@
+{
+ "to": "agy",
+ "task_type": "coding_build",
+ "task": "/mnt/g/projects/apps/coca-cola-ice-cold-v3-flagship-interacti/task.md",
+ "pid": 283242,
+ "tmuxSession": "cc-sub-coca-cola-ice-cold-v3-flag-2ae087",
+ "taskId": "7c23592e-ebab-4dd7-a81c-f629f583c970",
+ "stepId": "7c23592e-ebab-4dd7-a81c-f629f583c970",
+ "stepKey": null,
+ "taskTitle": null,
+ "agentName": null,
+ "started_at": "2026-11-18T18:27:47.183Z",
+ "account": "acc2",
+ "model": "gemini-4-hydrogen-high",
+ "effort": null,
+ "auto": true,
+ "retries": 0
+}

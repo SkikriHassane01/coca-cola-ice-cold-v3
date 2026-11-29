@@ -1,0 +1,578 @@
+[
+ {
+  "vp": "1440x900",
+  "header": {
+   "cw": 1440,
+   "hdrH": 64,
+   "innerL": 64.8,
+   "innerRightGap": 64.8,
+   "navCenterOffset": 0,
+   "wordmarkBottom": 38.5,
+   "sigBaselineApprox": 37.5,
+   "centersY": {
+    "brand": 31.5,
+    "cta": 31.5,
+    "links": [
+     31.5,
+     31.5,
+     31.5
+    ],
+    "hdrMid": 32
+   },
+   "ctaRightGap": 64.8
+  },
+  "rail": [
+   {
+    "at": "hero 0.1",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "hero 0.45",
+    "active": [
+     "02 Crossing"
+    ]
+   },
+   {
+    "at": "hero 0.8",
+    "active": [
+     "03 Arrival"
+    ]
+   },
+   {
+    "at": "hero 0.98",
+    "active": [
+     "03 Arrival"
+    ]
+   },
+   {
+    "at": "craft-wipe",
+    "active": [
+     "04 Frost"
+    ]
+   },
+   {
+    "at": "showcase",
+    "active": [
+     "05 Flavors"
+    ]
+   },
+   {
+    "at": "moments",
+    "active": [
+     "06 Moments"
+    ]
+   },
+   {
+    "at": "locator",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "footer",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "back-top",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "bottom",
+    "active": [
+     "07 Finder"
+    ]
+   }
+  ],
+  "hMargins": {
+   "hero": {
+    "left": 64.8,
+    "right": 64.8
+   },
+   "moments": {
+    "left": 64.8,
+    "right": 64.8
+   },
+   "footer": {
+    "left": 64.8,
+    "right": 64.8
+   },
+   "header": {
+    "left": 64.8,
+    "right": 64.8
+   },
+   "showcase": {
+    "left": 64.8,
+    "right": 64.8
+   }
+  },
+  "moments": [
+   {
+    "entryTop": 7987.7,
+    "mediaTop": 7987.7,
+    "mediaH": 519.3,
+    "mediaW": 415.5,
+    "capTop": 8523,
+    "btnBottom": 8775.7,
+    "entryBottom": 8775.7
+   },
+   {
+    "entryTop": 7987.7,
+    "mediaTop": 7987.7,
+    "mediaH": 519.3,
+    "mediaW": 415.5,
+    "capTop": 8523,
+    "btnBottom": 8775.7,
+    "entryBottom": 8775.7
+   },
+   {
+    "entryTop": 7987.7,
+    "mediaTop": 7987.7,
+    "mediaH": 519.3,
+    "mediaW": 415.5,
+    "capTop": 8523,
+    "btnBottom": 8775.7,
+    "entryBottom": 8775.7
+   }
+  ],
+  "overflowX": 0,
+  "errors": []
+ },
+ {
+  "vp": "1366x768",
+  "header": {
+   "cw": 1366,
+   "hdrH": 64,
+   "innerL": 61.5,
+   "innerRightGap": 61.5,
+   "navCenterOffset": 0,
+   "wordmarkBottom": 38.5,
+   "sigBaselineApprox": 37.5,
+   "centersY": {
+    "brand": 31.5,
+    "cta": 31.5,
+    "links": [
+     31.5,
+     31.5,
+     31.5
+    ],
+    "hdrMid": 32
+   },
+   "ctaRightGap": 61.5
+  },
+  "rail": [
+   {
+    "at": "hero 0.1",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "hero 0.45",
+    "active": [
+     "02 Crossing"
+    ]
+   },
+   {
+    "at": "hero 0.8",
+    "active": [
+     "03 Arrival"
+    ]
+   },
+   {
+    "at": "hero 0.98",
+    "active": [
+     "03 Arrival"
+    ]
+   },
+   {
+    "at": "craft-wipe",
+    "active": [
+     "04 Frost"
+    ]
+   },
+   {
+    "at": "showcase",
+    "active": [
+     "05 Flavors"
+    ]
+   },
+   {
+    "at": "moments",
+    "active": [
+     "06 Moments"
+    ]
+   },
+   {
+    "at": "locator",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "footer",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "back-top",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "bottom",
+    "active": [
+     "07 Finder"
+    ]
+   }
+  ],
+  "hMargins": {
+   "hero": {
+    "left": 61.5,
+    "right": 61.5
+   },
+   "moments": {
+    "left": 61.5,
+    "right": 61.5
+   },
+   "footer": {
+    "left": 61.5,
+    "right": 61.5
+   },
+   "header": {
+    "left": 61.5,
+    "right": 61.5
+   },
+   "showcase": {
+    "left": 61.5,
+    "right": 61.5
+   }
+  },
+  "moments": [
+   {
+    "entryTop": 7015.4,
+    "mediaTop": 7015.4,
+    "mediaH": 491.3,
+    "mediaW": 393,
+    "capTop": 7522.7,
+    "btnBottom": 7775.2,
+    "entryBottom": 7775.2
+   },
+   {
+    "entryTop": 7015.4,
+    "mediaTop": 7015.4,
+    "mediaH": 491.3,
+    "mediaW": 393,
+    "capTop": 7522.7,
+    "btnBottom": 7775.2,
+    "entryBottom": 7775.2
+   },
+   {
+    "entryTop": 7015.4,
+    "mediaTop": 7015.4,
+    "mediaH": 491.3,
+    "mediaW": 393,
+    "capTop": 7522.7,
+    "btnBottom": 7775.2,
+    "entryBottom": 7775.2
+   }
+  ],
+  "overflowX": 0,
+  "errors": []
+ },
+ {
+  "vp": "1280x720",
+  "header": {
+   "cw": 1280,
+   "hdrH": 64,
+   "innerL": 57.6,
+   "innerRightGap": 57.6,
+   "navCenterOffset": 0,
+   "wordmarkBottom": 38.5,
+   "sigBaselineApprox": 37.5,
+   "centersY": {
+    "brand": 31.5,
+    "cta": 31.5,
+    "links": [
+     31.5,
+     31.5,
+     31.5
+    ],
+    "hdrMid": 32
+   },
+   "ctaRightGap": 57.6
+  },
+  "rail": [
+   {
+    "at": "hero 0.1",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "hero 0.45",
+    "active": [
+     "02 Crossing"
+    ]
+   },
+   {
+    "at": "hero 0.8",
+    "active": [
+     "03 Arrival"
+    ]
+   },
+   {
+    "at": "hero 0.98",
+    "active": [
+     "03 Arrival"
+    ]
+   },
+   {
+    "at": "craft-wipe",
+    "active": [
+     "04 Frost"
+    ]
+   },
+   {
+    "at": "showcase",
+    "active": [
+     "05 Flavors"
+    ]
+   },
+   {
+    "at": "moments",
+    "active": [
+     "06 Moments"
+    ]
+   },
+   {
+    "at": "locator",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "footer",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "back-top",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "bottom",
+    "active": [
+     "07 Finder"
+    ]
+   }
+  ],
+  "hMargins": {
+   "hero": {
+    "left": 57.6,
+    "right": 57.6
+   },
+   "moments": {
+    "left": 57.6,
+    "right": 57.6
+   },
+   "footer": {
+    "left": 57.6,
+    "right": 57.6
+   },
+   "header": {
+    "left": 57.6,
+    "right": 57.6
+   },
+   "showcase": {
+    "left": 57.6,
+    "right": 57.6
+   }
+  },
+  "moments": [
+   {
+    "entryTop": 5341.5,
+    "mediaTop": 5341.5,
+    "mediaH": 458.6,
+    "mediaW": 366.9,
+    "capTop": 5816.1,
+    "btnBottom": 6068.1,
+    "entryBottom": 6068.1
+   },
+   {
+    "entryTop": 5341.5,
+    "mediaTop": 5341.5,
+    "mediaH": 458.7,
+    "mediaW": 366.9,
+    "capTop": 5816.1,
+    "btnBottom": 6068.1,
+    "entryBottom": 6068.1
+   },
+   {
+    "entryTop": 5341.5,
+    "mediaTop": 5341.5,
+    "mediaH": 458.6,
+    "mediaW": 366.9,
+    "capTop": 5816.1,
+    "btnBottom": 6068.1,
+    "entryBottom": 6068.1
+   }
+  ],
+  "overflowX": 0,
+  "errors": []
+ },
+ {
+  "vp": "390x844",
+  "header": {
+   "cw": 390,
+   "hdrH": 64,
+   "innerL": 20,
+   "innerRightGap": 20,
+   "navCenterOffset": "hidden",
+   "wordmarkBottom": 37,
+   "sigBaselineApprox": 36.6,
+   "centersY": {
+    "brand": 31.5,
+    "cta": 31.5,
+    "links": [
+     0,
+     0,
+     0
+    ],
+    "hdrMid": 32
+   },
+   "ctaRightGap": 76
+  },
+  "rail": [
+   {
+    "at": "hero 0.1",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "hero 0.45",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "hero 0.8",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "hero 0.98",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "craft-wipe",
+    "active": [
+     "04 Frost"
+    ]
+   },
+   {
+    "at": "showcase",
+    "active": [
+     "05 Flavors"
+    ]
+   },
+   {
+    "at": "moments",
+    "active": [
+     "06 Moments"
+    ]
+   },
+   {
+    "at": "locator",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "footer",
+    "active": [
+     "07 Finder"
+    ]
+   },
+   {
+    "at": "back-top",
+    "active": [
+     "01 Descent"
+    ]
+   },
+   {
+    "at": "bottom",
+    "active": [
+     "07 Finder"
+    ]
+   }
+  ],
+  "hMargins": {
+   "hero": {
+    "left": 20,
+    "right": 20
+   },
+   "moments": {
+    "left": 20,
+    "right": 20
+   },
+   "footer": {
+    "left": 20,
+    "right": 20
+   },
+   "header": {
+    "left": 20,
+    "right": 20
+   },
+   "showcase": {
+    "left": 20,
+    "right": 20
+   }
+  },
+  "moments": [
+   {
+    "entryTop": 3220.2,
+    "mediaTop": 3220.2,
+    "mediaH": 262.5,
+    "mediaW": 350,
+    "capTop": 3498.7,
+    "btnBottom": 3734,
+    "entryBottom": 3734
+   },
+   {
+    "entryTop": 3774,
+    "mediaTop": 3774,
+    "mediaH": 262.5,
+    "mediaW": 350,
+    "capTop": 4052.5,
+    "btnBottom": 4287.8,
+    "entryBottom": 4287.8
+   },
+   {
+    "entryTop": 4327.8,
+    "mediaTop": 4327.8,
+    "mediaH": 262.5,
+    "mediaW": 350,
+    "capTop": 4606.3,
+    "btnBottom": 4841.5,
+    "entryBottom": 4841.5
+   }
+  ],
+  "overflowX": 0,
+  "errors": []
+ }
+]

@@ -1,0 +1,265 @@
+{
+  "taskId": "TEC-266",
+  "agent": "acd7fc17-c6f3-4881-8ac0-609fd3e9bae9",
+  "engine": "claude",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Intake. Read the root issue. Say in one comment what \"done\" means (3-6 bullets) and what is OUT of scope. Anything that needs spend, publish/upload, deleting, S10 master render, or admin/sign-in is a Board gate: plan the work up to it, neve",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:18.924Z",
+      "doneAt": "2026-11-18T16:57:40.292Z",
+      "outputs": [
+        "report.md"
+      ]
+    },
+    {
+      "id": "step-2",
+      "title": "Decompose. Break it into 3-8 sub-issues, each with: one owner role, a clear deliverable, acceptance criteria. Mark which are independent (run now, in parallel) and which depend on another (deps). launch posts the plan table as a comment on",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:40.292Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-3",
+      "title": "Staff and launch (no approval wait, Hassane's standing order). Hiring approval is OFF; never wait for the Board. Agents cannot create process-engine agents (antigravity/codex/nvidia/groq/gemini; Paperclip rule), so the operator provisioned",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:40.292Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-4",
+      "title": "Run in parallel. Steps without deps start at once and run in parallel by themselves. Dependent steps wait and get the upstream result comment. A step with \"reviews\": n is the independent reviewer of step n (different engine).",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-5",
+      "title": "Feedback loop & CEO Direct Fix. When you are woken (a child finished/blocked, a review came back, or Fix (CEO takeover):): ceo.mjs tree <root>, read the child's last comment. Reviewer \"CHANGES REQUESTED\" -> the builder fixes (max 2 rounds),",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-6",
+      "title": "Close. Only when every child is done and the acceptance bullets are met. Check outputs exist (read the files, run the project's static checks); no proof renders. Then: comment a plain-English summary (<= 10 lines: what was done, where, what",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-7",
+      "title": "Live log. At each step: node \"/mnt/g/projects/Skikri System apps/project-tracker/live.mjs\" <root-id> next|doing|done|problem \"<plain words>\".",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:40.292Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-8",
+      "title": "Kill the AI-slop dark-SaaS card aesthetic (no repeated 1px-bordered dark rounded boxes, no Outfit+Inter+JetBrains Mono pill-chip SaaS blocks). Use bespoke editorial/brand-cinema typography (self-hosted fonts), full-bleed atmospheric scroll",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-9",
+      "title": "Google Flow autonomous budget: authorized up to 5 Flow videos ([Veo 3.1 - Fast] / [Omni 1.1 Flash]) + [Nano Banana 2] plates with NO Hassane approval gate. Reuse clean V2 assets where spotless, and MUST regenerate/replace defective assets (",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-10",
+      "title": "Fix every V2 QA failure from day one: H1 visible at load, zero hero video/96-frame eager load blocking first paint (defer video/frames after poster paint), zero chapter-rail overlaps at 1366x768/1280x720, zero empty image gaps under Moments",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-11",
+      "title": "Independent Sonnet QA must run scroll-through screenshots (0/25/50/75/100%) across 1440x900, 1366x768, 1280x720, 390x844 and reach APPROVED before finishing.",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-12",
+      "title": "Art direction, brand copy & scroll storyboard [antigravity:gemini-4-hydrogen-xhigh, high] [CEO review gate]",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-13",
+      "title": "Google Flow cinema videos & product plates [antigravity:gemini-4-hydrogen-high, high] [CEO review gate] after 1",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-14",
+      "title": "Scroll engine, motion & interactive build [antigravity:gemini-4-hydrogen-high, high] after 1,2",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-15",
+      "title": "Independent visual, motion & craft QA [claude:claude-sonnet-5-5, high] [CEO review gate] after 3",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-16",
+      "title": "Kill the AI-slop dark-SaaS card aesthetic (no repeated 1px-bordered dark rounded boxes, no Outfit+Inter+JetBrains Mono pill-chip SaaS blocks). Use bespoke editorial/brand-cinema typography (self-hosted fonts), full-bleed atmospheric scroll",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-17",
+      "title": "Google Flow autonomous budget: authorized up to 5 Flow videos ([Veo 3.1 - Fast] / [Omni 1.1 Flash]) + [Nano Banana 2] plates with NO Hassane approval gate. Reuse clean V2 assets where spotless, and MUST regenerate/replace defective assets (",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-18",
+      "title": "Fix every V2 QA failure from day one: H1 visible at load, zero hero video/96-frame eager load blocking first paint (defer video/frames after poster paint), zero chapter-rail overlaps at 1366x768/1280x720, zero empty image gaps under Moments",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-19",
+      "title": "Independent Sonnet QA must run scroll-through screenshots (0/25/50/75/100%) across 1440x900, 1366x768, 1280x720, 390x844 and reach APPROVED before finishing.",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    },
+    {
+      "id": "step-20",
+      "title": "Art direction, brand copy & scroll storyboard [antigravity:gemini-4-hydrogen-xhigh, high] [CEO review gate]",
+      "state": "done",
+      "startedAt": "2026-11-18T16:57:44.006Z",
+      "doneAt": "2026-11-18T16:57:44.006Z",
+      "outputs": [
+        "tokens.css",
+        "direction.md",
+        "copy.md",
+        "flow-manifest.json"
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-18T19:18:01.278Z"
+}

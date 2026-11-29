@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "files": [
+    "src/styles/main.css",
+    "tokens.css",
+    "src/scenes/hero.js",
+    "src/interactions/frost-wipe.js",
+    "dist/index.html",
+    "dist/assets/index-E92GIv6l.css",
+    "dist/assets/motion-CunjM523.js",
+    "dist/assets/index-ClQGdA0G.js"
+  ],
+  "counts": {
+    "unit_tests_passed": 16,
+    "unit_tests_total": 16,
+    "playwright_selftest_passed": 35,
+    "playwright_selftest_total": 35,
+    "qa_matrix_configs_verified": 5,
+    "non_hero_rail_overlaps": 0,
+    "console_errors": 0,
+    "console_warnings": 0
+  },
+  "notes": "Fixed all 5 QA round 1 items: sticky viewport-height Craft & Fizz stage, dots-only <1500px chapter rail with safe right gutters + showcase vignette, Moment 1 top-cropped cans removing black bucket void, Moment 3 1.12 line-height, and stronger hero left scrim.\nAll 16/16 Vitest unit tests, vite build, 35/35 Playwright self-test checks, and multi-viewport matrix screenshots pass with zero overflow and zero console errors.",
+  "unverified": [
+    "Physical mouse-wheel Lenis inertia feel (verified via scripted scrollTo in headless Chromium)"
+  ],
+  "reusable": [
+    {
+      "kind": "component",
+      "title": "Sticky viewport-balanced craft & frost-wipe stage with ResizeObserver canvas resync",
+      "path": "src/interactions/frost-wipe.js",
+      "why": "Keeps interactive canvas resolution synced when container height scales with svh and sticky layout."
+    }
+  ]
+}
