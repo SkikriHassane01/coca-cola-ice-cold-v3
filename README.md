@@ -1,12 +1,33 @@
-# Coca-Cola Ice-Cold V3: Flagship Interactive Scroll-Cinema Landing Page
+# Coca-Cola Ice-Cold V3
 
-Upgrade the Coca-Cola Ice-Cold scrolling landing page to V3 — flagship Awwwards-caliber interactive scroll-cinema marketing experience (GSAP ScrollTrigger + Lenis + ScrollScrubEngine + Google Flow).
+Interactive scroll-cinema landing page built with GSAP ScrollTrigger, Lenis smooth scrolling, and a two-tier scroll-scrubbing video engine.
 
-- **Live:** https://skikrihassane01.github.io/coca-cola-ice-cold-v3/
+[![Coca-Cola Ice-Cold V3 Preview](docs/preview.gif)](https://skikrihassane01.github.io/coca-cola-ice-cold-v3/)
+
+- **Live Demo:** https://skikrihassane01.github.io/coca-cola-ice-cold-v3/
 - **Strategy & Offer:** [docs/strategy-and-offer.md](docs/strategy-and-offer.md)
 
-## Loading speed (slow networks)
+## Highlights
 
-- Hero scroll-scrub ships in two tiers: `hero-scrub-lite.mp4` (640x360, ~0.6 MB) starts scrubbing right after the poster; `hero-scrub.mp4` (1280x720, ~2.2 MB) downloads in the background and is swapped in without a visible jump. Links that report 3g keep the lite tier; 2g / Save-Data keep the static poster.
-- First paint: an inline ~370-byte blurred JPEG sits behind the real poster; the poster preload matches the format the `<picture>` picks (AVIF).
-- Re-encode videos with `node scripts/optimize-media.mjs` (needs `raw_assets/` + ffmpeg). Measure with `node scripts/perf-bench.mjs --dir dist --profile slow4g|fast3g|slow3g` (headless Chromium, throttled network, reports first visual, scrub-ready time, bytes, console errors, failed requests).
+- **Scroll-Scrubbed Hero Cinema:** Two-tier adaptive video (`hero-scrub-lite.mp4` 640×360 for instant scrub, upgrading in the background to `hero-scrub.mp4` 1280×720; 2G/Save-Data fall back to the AVIF poster with an inline LQIP).
+- **Interactive Craft & Frost Layer:** Drag-to-clear condensation reveal, flavor & pack explorer, and chapter-rail scroll navigation.
+- **Performance Benchmarked:** Tuned for fast first paint and Smooth 4G/3G scrub readiness (`node scripts/perf-bench.mjs --dir dist --profile slow4g`).
+
+## Stack
+
+- Vite
+- GSAP + ScrollTrigger
+- Lenis
+- Vitest + Playwright
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+```bash
+npm run build
+npm run preview
+```
